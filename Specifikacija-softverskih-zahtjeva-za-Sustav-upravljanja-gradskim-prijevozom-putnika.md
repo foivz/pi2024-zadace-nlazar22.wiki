@@ -2,4 +2,19 @@
 
 ## Uvod
 ### Svrha
-Svrha ovog Softverskog zahtjeva za specifikaciju (SRS) dokumenta je osigurati jasan i detaljan opis potreba i zahtjeva za digitalizacijom poslovnih procesa vezanih uz gradski prijevoz putnika pomoću aplikacije "CityLink". Dokument je namijenjen svim relevantnim dionicima u tvrtki za prijevoz putnika, uključujući upravu, menadžment, razvojni tim i ostale zaposlenike koji će sudjelovati u implementaciji ili korištenju novog digitalnog sustava. Cilj je korištenje papirnatih dokumenata zamijeniti s digitalnim sustavom koji omogućuje brži, efikasniji i precizniji rad. Digitalizacija će omogućiti zaposlenicima da jednostavno definiraju i upravljaju vozilima, stanicama, linijama i voznim redom, te da prate lokaciju autobusa u stvarnom vremenu radi poboljšane sigurnosti i logistike. SRS dokument će služiti kao temelj za razvoj softverskog rješenja koje će zadovoljiti potrebe tvrtke za prijevoz putnika. Uključivat će detaljan opis zahtjeva, funkcionalnosti i tehničkih specifikacija potrebnih za razvoj aplikacije koja će podržavati digitalizaciju poslovanja i unaprijediti kvalitetu usluge gradskog prijevoza.
+Svrha ovog Softverskog zahtjeva za specifikaciju (SRS) dokumenta je osigurati jasan i detaljan opis potreba i zahtjeva za digitalizacijom poslovnih procesa vezanih uz gradski prijevoz putnika. Dokument je namijenjen svim relevantnim dionicima u tvrtki za prijevoz putnika, uključujući upravu, menadžment, razvojni tim i ostale zaposlenike koji će sudjelovati u implementaciji ili korištenju novog digitalnog sustava. Cilj je korištenje papirnatih dokumenata zamijeniti s digitalnim sustavom koji omogućuje brži, efikasniji i precizniji rad. Digitalizacija će omogućiti zaposlenicima da jednostavno definiraju i upravljaju vozilima, stanicama, linijama i voznim redom, te da prate lokaciju autobusa u stvarnom vremenu radi poboljšane sigurnosti i logistike. SRS dokument će služiti kao temelj za razvoj softverskog rješenja koje će zadovoljiti potrebe tvrtke za prijevoz putnika. Uključivat će detaljan opis zahtjeva, funkcionalnosti i tehničkih specifikacija potrebnih za razvoj aplikacije koja će podržavati digitalizaciju poslovanja i unaprijediti kvalitetu usluge gradskog prijevoza.
+
+### Opseg
+Softversko rješenje se bavi digitalizacijom poslovnih procesa tvrtke koja se bavi gradskim prijevozom putnika, kao i poboljšanjem kvalitete usluge prijevoza za krajnje korisnike. S obzirom na to da se trenutno poslovanje vodi "na papiru", digitalizacija će omogućiti zaposlenicima tvrtke da definiraju i upravljaju vozilima, stanicama, linijama i voznom tablicom. Dodatno, softver će omogućiti praćenje lokacije autobusa u stvarnom vremenu, kao i generiranje strukturiranih izvješća o voznom parku, stanicama, linijama i voznom redu. Naziv softverskog rješenja koje će se koristiti u ostatku dokumenta je "CityLink". CityLink predstavlja potpuno novo softversko rješenje, dizajnirano kako bi zamijenilo tradicionalni papirnati sustav upravljanja gradskim prijevozom. Ovo rješenje će u potpunosti transformirati način na koji tvrtka upravlja svojim poslovanjem i pruža usluge krajnjim korisnicima.
+Što će "CityLink" raditi:
+* Prikazivat će raspored vožnje po linijama, vrijeme polaska i dolaska sa svake stanice
+* Statistički će izračunati broj putnika koji koriste određenu liniju bit će dostupa
+* Prikazivat će cijene karata za različite linije ili relacije koje će biti dostupne za kupnju putem online bankarstva ili slično
+* Ažurirat će informacije o vremenskim rasporedima vožnji od strane administratora bit će dostupne korisnicima
+* Izrađivat će izvještaje o rasporedu vožnje za sve autobusne linije, što uključuje vrijeme polaska, dolaska i trajanje putovanja
+* Izrađivat će izvještaje o pritužbama i povratnim informacijama kako bi tvrtka pratila zadovoljstvo putnika te identificirala prostor za poboljšanje
+* Analizirat će najfrekventnije stanice, tj. statističke podatke za one stanice koje putnici najviše koriste
+* Analizirat će točnost polazaka autobusa s različitih stanica te prosječna kašnjenja istih
+Što "CityLink" neće raditi:
+* Pružanje personaliziranih preporuka korisnika neće biti dostupne
+* 
