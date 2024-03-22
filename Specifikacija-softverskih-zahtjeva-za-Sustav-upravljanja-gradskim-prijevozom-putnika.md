@@ -8,6 +8,7 @@ Svrha ovog Softverskog zahtjeva za specifikaciju (SRS) dokumenta je osigurati ja
 Softversko rješenje se bavi digitalizacijom poslovnih procesa tvrtke koja se bavi gradskim prijevozom putnika, kao i poboljšanjem kvalitete usluge prijevoza za krajnje korisnike. S obzirom na to da se trenutno poslovanje vodi "na papiru", digitalizacija će omogućiti zaposlenicima tvrtke da definiraju i upravljaju vozilima, stanicama, linijama i voznom tablicom. Dodatno, softver će omogućiti praćenje lokacije autobusa u stvarnom vremenu, kao i generiranje strukturiranih izvješća o voznom parku, stanicama, linijama i voznom redu. Naziv softverskog rješenja koje će se koristiti u ostatku dokumenta je "CityLink". CityLink predstavlja potpuno novo softversko rješenje, dizajnirano kako bi zamijenilo tradicionalni papirnati sustav upravljanja gradskim prijevozom. Ovo rješenje će u potpunosti transformirati način na koji tvrtka upravlja svojim poslovanjem i pruža usluge krajnjim korisnicima.
 
 <br>Što će "CityLink" raditi:
+* Kreiranje korisničkog računa putnika/zaposlenika
 * Prikazivat će raspored vožnje po linijama, vrijeme polaska i dolaska sa svake stanice
 * Statistički će izračunati broj putnika koji koriste određenu liniju bit će dostupa
 * Prikazivat će cijene karata za različite linije ili relacije koje će biti dostupne za kupnju putem online bankarstva ili slično
@@ -110,35 +111,35 @@ Postoje pretpostavke i otvorena pitanja čiji naknadni ishodi mogu utjecaji na z
 4. Integracija s postojećim sustavima: Od samog početka očekuje se integracija "CityLinka" s postojećom IT infrastrukturom tvrtke za prijevoz i vanjskim sustavima, no tijekom implementacije softverskog rješenja može doći do određenih problema ili promjena u tim infrastrukturama što zahtijeva dodatne prilagodbe u integraciji.
 
 ### Ostalo
-Jedna od funkcionalnosti sustava je da prati broj putnika koji koristi određenu autobusnu liniju, ali još nije osmišljeno kako bi se svakom putniku moglo bilježiti koliko je puta putovao kojom autobusnom linijom te bi mu se na temelju toga mogle pružati personalizirane preporuke na temelju učestalosti korištenja određenih autobusnih linija.
+Jedna od funkcionalnosti sustava je da prati broj putnika koji koristi određenu autobusnu liniju, ali još nije osmišljeno kako bi se svakom putniku moglo bilježiti koliko je puta putovao kojom autobusnom linijom te bi mu se na temelju toga mogle pružati personalizirane preporuke na temelju učestalosti korištenja određenih autobusnih linija. Također, kod kreiranja korisničkog još nije osmišljeno kako da putnik odabere je li npr. student, umirovljenik, dijete ili sl. kako bi dobio određene privilegije.
 
 ## FUNKCIONALNI ZAHTJEVI
 
 Identifikator|FZ-1
 -------------|----
-Zahtjev| Prikaz rasporeda vožnje po linijama
-Obrazloženje| Korisnici mogu pregledavati raspored vožnje za svaku autobusnu liniju, uključujući vremena polaska i dolaska na svakoj stanici.
-Način provjere| 
-Prioritet[1-5]| 4
+Zahtjev| Mogućnost kreiranja korisničkog računa za putnika/zaposlenika s mogućnošću pristupa određenim funkcionalnostima
+Obrazloženje| Kreiranje korisničkog računa ključno je za identifikaciju i autentifikaciju korisnika te omogućava pristup određenim funkcionalnostima sustava. Za putnike omogućava rezervaciju, pregled ranijih putovanja i slično, dok za zaposlenike omogućava pristup administrativnim opcijama i drugim unutarnjim resursima
+Način provjere| Korisnik se uspješno registrira kroz sustav koristeći valjane podatke. Nakon toga, može se prijaviti u sustav koristeći unesene podatke i pristupiti funkcionalnostima povezanim s njegovim statusom (putnik/zaposlenik)
+Prioritet[1-5]| 1
 Izvor/porijeklo| Uprava AP-a
 
 ***
 
 Identifikator|FZ-2
 -------------|----
-Zahtjev| Statistika putovanja
-Obrazloženje| Korisnici mogu pregledavati statističke podatke o broju putnika koji koriste određenu liniju u određenom vremenskom razdoblju.
-Način provjere| 
-Prioritet[1-5]| 5
+Zahtjev| Prikaz rasporeda vožnje po linijama, uz mogućnost filtriranja po odabranim linijama i vremenskim intervalima
+Obrazloženje| Prikaz rasporeda vožnje po linijama ključan je za putnike kako bi im pružio informacije o planiranim dolascima i polascima vozila, što im omogućava bolje planiranje putovanja
+Način provjere| Korisnik će odabrati željenu liniju i vremenski interval te provjeriti prikazani raspored. Prikazani raspored trebao bi točno odražavati planirane dolaske i polaske vozila za odabrane linije i vremenski interval
+Prioritet[1-5]| 2
 Izvor/porijeklo| Uprava AP-a
 
 ***
 
 Identifikator|FZ-3
 -------------|----
-Zahtjev| Prikaz cijena karata
-Obrazloženje| Korisnici mogu vidjeti cijene karata za različite linije ili relacije kako bi se informirali o troškovima putovanja.
-Način provjere| 
+Zahtjev| Generiranje statističkih podataka o putovanjima, uključujući informacije o broju putnika, prosječnoj popunjenosti vozila, najčešćim destinacijama i slično
+Obrazloženje| Podaci pomažu u donošenju odluka vezanih za nadogradnju sustava, raspored vožnje i pružanje dodatnih usluga
+Način provjere| Generirati statističke izvještaje za određeni vremenski period (npr. mjesec) koji će sadržavati relevantne informacije o putovanjima.
 Prioritet[1-5]| 3
 Izvor/porijeklo| Uprava AP-a
 
@@ -146,54 +147,73 @@ Izvor/porijeklo| Uprava AP-a
 
 Identifikator|FZ-4
 -------------|----
-Zahtjev| Ažuriranje informacija o vremenskim rasporedima
-Obrazloženje| Administratori mogu unositi promjene u vremenskim rasporedima vožnje, uključujući promjene u polascima, dolascima ili frekvenciji vožnje na određenoj liniji.
-Način provjere| 
+Zahtjev| Prikaz cijena karata za javni prijevoz, uz mogućnost filtriranja po vrsti karte i razdoblju putovanja
+Obrazloženje| Prikaz cijena karata ključan je za korisnike kako bi im pružio informacije o troškovima putovanja i omogućio planiranje financija
+Način provjere| Prikazane cijene odabranih karti trebale bi biti točne i odgovarati stvarnim tarifama koje se primjenjuju u sustavu
 Prioritet[1-5]| 2
-Izvor/porijeklo| Direktor AP-a
+Izvor/porijeklo| Uprava AP-a
 
 ***
 
 Identifikator|FZ-5
 -------------|----
-Zahtjev| Izrada izvještaja o rasporedu vožnje
-Obrazloženje| Korisnici mogu generirati izvještaje o rasporedu vožnje za sve autobusne linije, uključujući informacije o vremenima polaska, dolaska i trajanju putovanja.
-Način provjere| 
-Prioritet[1-5]| 1
+Zahtjev| Online kupnja karata za javni prijevoz, uz mogućnost odabira vrste karte, broja karata, razdoblja putovanja te sigurnog plaćanja
+Obrazloženje| Ova funkcionalnost olakšava i ubrzava korisnicima planiranje putovanja i poboljšava njihovo iskustvo s uslugom javnog prijevoza.
+Način provjere| Simulirati online kupnju karte kroz korisničko sučelje sustava
+Prioritet[1-5]| 2
 Izvor/porijeklo| Uprava AP-a
 
 ***
 
 Identifikator|FZ-6
 -------------|----
-Zahtjev| Izrada izvještaja o pritužbama i povratnim informacijama
-Obrazloženje| Korisnici mogu generirati izvještaje o pritužbama i povratnim informacijama putnika, omogućujući tvrtki da prati zadovoljstvo putnika i identificira područja za poboljšanje.
-Način provjere| 
-Prioritet[1-5]| 2
-Izvor/porijeklo| Uprava AP-a
+Zahtjev| Ažuriranje informacija o vremenskim rasporedima, uz mogućnost promjene dolazaka i polazaka vozila, kao i dodavanje ili brisanje ruta.
+Obrazloženje| Zaposlenici trebaju imati mogućnost brze intervencije kako bi odgovorili na promjene u operativnim uvjetima, poput radova na cestama, prometnih gužvi ili izvanrednih događaja
+Način provjere| Administrator će koristiti sučelje za ažuriranje rasporeda vožnje, izvršiti promjene u dolascima i polascima vozila te dodati ili izbrisati rute te će korisnik preko svog sučelja provjeriti poklapaju li se promjene
+Prioritet[1-5]| 1
+Izvor/porijeklo| Direktor AP-a
 
 ***
 
 Identifikator|FZ-7
 -------------|----
-Zahtjev| Analiza najfrekventnijih stanica
-Obrazloženje| Sustav prikazuje statističke podatke o najfrekventnijim autobusnim stanicama na temelju broja putnika koji ih koriste.
-Način provjere| 
-Prioritet[1-5]| 3
+Zahtjev| Izrada izvještaja o rasporedu vožnje za određeno razdoblje, uz mogućnost filtriranja po datumu i autobusnim linijama
+Obrazloženje| Izrada izvještaja o rasporedu vožnje korisna je za administrativne svrhe, kao što su praćenje operativnih performansi, analiza opterećenja na linijama i slično
+Način provjere| Zaposlenik će generirati izvještaj o rasporedu vožnje za odabrano razdoblje i provjeriti je li generirani izvještaj sadržajan, točan i relevantan za analizu
+Prioritet[1-5]| 2
 Izvor/porijeklo| Uprava AP-a
 
 ***
 
 Identifikator|FZ-8
 -------------|----
-Zahtjev| Analiza točnosti i kašnjenja
-Obrazloženje| Sustav pruža statističke podatke o točnosti polazaka autobusa s različitih stanica te o prosječnim kašnjenjima.
-Način provjere|
-Prioritet[1-5]| 3
+Zahtjev| Izrada izvještaja o pritužbama i povratnim informacijama
+Obrazloženje| Izrada izvještaja o pritužbama i povratnim informacijama ključna je za praćenje zadovoljstva korisnika, identifikaciju problema i poboljšanje kvalitete usluge
+Način provjere| Zaposlenik pregledava izvještaje korisnika te ih detaljno analizira.
+Prioritet[1-5]| 2
 Izvor/porijeklo| Uprava AP-a
 
 ***
 
+Identifikator|FZ-9
+-------------|----
+Zahtjev| Analiza najfrekventnijih stanica
+Obrazloženje| Sustav prikazuje statističke podatke o najfrekventnijim autobusnim stanicama na temelju broja putnika koji ih koriste kako bi se povećala učinkovitost usluge
+Način provjere| Zaposlenik provjerava te određuje jesu li izvještaji sadržajni, točni i relevantni za analizu
+Prioritet[1-5]| 5
+Izvor/porijeklo| Uprava AP-a
+
+***
+
+Identifikator|FZ-10
+-------------|----
+Zahtjev| Analiza točnosti i kašnjenja polazaka i odlazaka vozila do određenih stanica
+Obrazloženje| Omogućava identifikaciju problema s točnošću rasporeda vožnje, identifikaciju čestih uzroka kašnjenja te olakšava donošenje odluka za poboljšanja usluge
+Način provjere| Generirati izvještaj o točnosti i kašnjenju dolazaka i polazaka vozila za odabrano razdoblje te provjeriti podudaraju li se stvarna vremena s planiranim vremenima te izračunati prosječno kašnjenje za odabrane linije i vremensko razdoblje
+Prioritet[1-5]| 3
+Izvor/porijeklo| Uprava AP-a
+
+***
 
 ### Dinamika realizacije zahtjeva (engl. Apportioning of requirements)
 
