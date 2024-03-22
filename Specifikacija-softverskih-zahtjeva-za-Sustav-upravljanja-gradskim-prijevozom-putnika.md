@@ -16,7 +16,6 @@ Softversko rješenje se bavi digitalizacijom poslovnih procesa tvrtke koja se ba
 * Izrađivat će izvještaje o pritužbama i povratnim informacijama kako bi tvrtka pratila zadovoljstvo putnika te identificirala prostor za poboljšanje
 * Analizirat će najfrekventnije stanice, tj. statističke podatke za one stanice koje putnici najviše koriste
 * Analizirat će točnost polazaka autobusa s različitih stanica te prosječna kašnjenja istih
-* Pratit će lokaciju autobusa zbog poboljšanja sigurnosti i logistike putem GPS-a
 
 <br>Što "CityLink" neće raditi:
 * Pružati personalizirane preporuke za korisnika 
@@ -53,6 +52,16 @@ U ostatku dokumenta govorit će se o Općenitom opisu CityLinka, konkretno o per
 Softversko rješenje "CityLink" predstavlja integrirani sustav upravljanja gradskim prijevozom putnika, koje će u potpunosti zamijeniti trenutni papirnati sustav. Ovo softversko rješenje potpuno je neovisno. Osim toga, "CityLink" će se integrirati s vanjskim sustavima kao što su GPS servisi za praćenje lokacije autobusa u stvarnom vremenu, online bankarstvo za kupnju karata te platforme za korisničku podršku i povratne informacije od putnika. "CityLink" će morati uskladiti svoje zahtjeve s cjelokupnim sustavom tvrtke za gradski prijevoz. To uključuje osiguranje kompatibilnosti s postojećom IT infrastrukturom, usklađivanje sa sigurnosnim standardima tvrtke i sl. Uz to, "CityLink" će koristiti vanjske resurse poput DBMS-a za pohranu i upravljanje podacima, operacijskih sustava za osnovno izvršavanje aplikacije te web servisa i API-ja za komunikaciju s vanjskim sustavima. 
 
 ### Funkcije proizvoda
+Glavne funkcije koje "CityLink sadrži:
+* Prikaz rasporeda vožnje - korisnici mogu pregledavati raspored vožnje za svaku autobusnu liniju, uključujući vremena polaska i dolaska na svakoj stanici
+* Statistike putovanja - korisnici mogu pregledavati statističke podatke o broju putnika koji koriste određenu liniju u određenom vremenskom razdoblju
+* Prikaz cijena karata - korisnici mogu vidjeti cijene karata za različite linije ili relacije kako bi se informirali o troškovima putovanja
+* Ažuriranje informacija o vremenskim rasporedima - administratori mogu unositi promjene u vremenskim rasporedima vožnje, uključujući promjene u polascima, dolascima ili frekvenciji vožnje na određenoj liniji
+* Izrada izvještaja o rasporedu vožnje - korisnici mogu generirati izvještaje o rasporedu vožnje za sve autobusne linije, uključujući informacije o vremenima polaska, dolaska i trajanju putovanja
+* Izrada izvještaja o pritužbama i povratnim informacijama - korisnici mogu generirati izvještaje o pritužbama i povratnim informacijama putnika, omogućujući tvrtki da prati zadovoljstvo putnika i identificira područja za poboljšanje
+* Analiza najfrekventnijih stanica - sustav prikazuje statističke podatke o najfrekventnijim autobusnim stanicama na temelju broja putnika koji ih koriste
+* Analiza točnosti i kašnjenja - sustav pruža statističke podatke o točnosti polazaka autobusa s različitih stanica te o prosječnim kašnjenjima.
+
 ### Karakteristike korisnika
 ### Ograničenja
 ### Pretpostavke i ovisnosti
