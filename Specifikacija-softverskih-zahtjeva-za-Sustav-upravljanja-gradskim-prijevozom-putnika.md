@@ -6,6 +6,7 @@ Svrha ovog Softverskog zahtjeva za specifikaciju (SRS) dokumenta je osigurati ja
 
 ### Opseg
 Softversko rješenje se bavi digitalizacijom poslovnih procesa tvrtke koja se bavi gradskim prijevozom putnika, kao i poboljšanjem kvalitete usluge prijevoza za krajnje korisnike. S obzirom na to da se trenutno poslovanje vodi "na papiru", digitalizacija će omogućiti zaposlenicima tvrtke da definiraju i upravljaju vozilima, stanicama, linijama i voznom tablicom. Dodatno, softver će omogućiti praćenje lokacije autobusa u stvarnom vremenu, kao i generiranje strukturiranih izvješća o voznom parku, stanicama, linijama i voznom redu. Naziv softverskog rješenja koje će se koristiti u ostatku dokumenta je "CityLink". CityLink predstavlja potpuno novo softversko rješenje, dizajnirano kako bi zamijenilo tradicionalni papirnati sustav upravljanja gradskim prijevozom. Ovo rješenje će u potpunosti transformirati način na koji tvrtka upravlja svojim poslovanjem i pruža usluge krajnjim korisnicima.
+
 <br>Što će "CityLink" raditi:
 * Prikazivat će raspored vožnje po linijama, vrijeme polaska i dolaska sa svake stanice
 * Statistički će izračunati broj putnika koji koriste određenu liniju bit će dostupa
