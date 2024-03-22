@@ -101,8 +101,6 @@ Ograničenja koja utječu na razvoj softverskog rješenja za Sustav upravljanja 
 4. Pouzdanost:
 * Potreba za visokom pouzdanošću i stabilnošću sustava
 
-Ova ograničenja su ključna za razvoj softverskog rješenja "CityLink", kako bi se osiguralo da zadovoljava sve relevantne propise i tehničke standarde te da daje dojam pouzdanosti.
-
 ### Pretpostavke i ovisnosti
 
 ### Ostalo
