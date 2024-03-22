@@ -49,3 +49,4 @@ Reference koje se koriste u dokumentu:
 U ostatku dokumenta govorit će se o Općenitom opisu CityLinka, konkretno o perspektivi proizvoda, funkciji proizvoda, karakteristici korisnika, ograničenju, pretpostavci i ovisnosti te nekim ostalim aspektima problemske domene i budućeg softverskog rješenja. Isto tako, naglasak će biti na funkcionalnim zahtjevima te dinamici njihove realizacije i nefunkcionalnim zahtjevima, konkretno, izgledu softvera, upotrebljivosti softvera, performansi softvera, izvođenju softvera i okruženja te sigurnosti i privatnosti. Na samom kraju dolaze skice zaslona, vizualizirane značajke vezano uz interakciju između krajnjeg korisnika i softveskog rješenja.
 
 ## OPĆENITI OPIS
+### Perspektiva proizvoda
