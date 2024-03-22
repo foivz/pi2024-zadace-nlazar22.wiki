@@ -51,3 +51,23 @@ U ostatku dokumenta govorit će se o Općenitom opisu CityLinka, konkretno o per
 ## OPĆENITI OPIS
 ### Perspektiva proizvoda
 Softversko rješenje "CityLink" predstavlja integrirani sustav upravljanja gradskim prijevozom putnika, koje će u potpunosti zamijeniti trenutni papirnati sustav. Ovo softversko rješenje potpuno je neovisno. Osim toga, "CityLink" će se integrirati s vanjskim sustavima kao što su GPS servisi za praćenje lokacije autobusa u stvarnom vremenu, online bankarstvo za kupnju karata te platforme za korisničku podršku i povratne informacije od putnika. "CityLink" će morati uskladiti svoje zahtjeve s cjelokupnim sustavom tvrtke za gradski prijevoz. To uključuje osiguranje kompatibilnosti s postojećom IT infrastrukturom, usklađivanje sa sigurnosnim standardima tvrtke i sl. Uz to, "CityLink" će koristiti vanjske resurse poput DBMS-a za pohranu i upravljanje podacima, operacijskih sustava za osnovno izvršavanje aplikacije te web servisa i API-ja za komunikaciju s vanjskim sustavima. 
+
+### Funkcije proizvoda
+### Karakteristike korisnika
+### Ograničenja
+### Pretpostavke i ovisnosti
+### Ostalo
+
+## FUNKCIONALNI ZAHTJEVI
+### Dinamika realizacije zahtjeva (engl. Apportioning of requirements)
+
+## NEFUNKCIONALNI ZAHTJEVI
+### Izgled softvera
+### Upotrebljivost softvera
+### Performanse softvera
+### Izvođenja softvera i okruženje
+### Sigurnost i privatnost
+### Ostalo
+Ne postoje dodatni nefunkcionalni zahtjevi, već su svi navedeni prije.
+
+## SKICE ZASLONA
