@@ -24,3 +24,5 @@ Softversko rješenje se bavi digitalizacijom poslovnih procesa tvrtke koja se ba
 
 Dobrobiti i unaprjeđenja koja očekujemo da će softversko rješenje donijeti su povećana efikasnost i točnost u vođenju poslovnih procesa, Poboljšana usluga za krajnje korisnike putem bolje organizacije i praćenja vozila, 
 smanjenje administrativnih troškova i vremena itd.
+
+### Definicije, akronimi i skraćenice
