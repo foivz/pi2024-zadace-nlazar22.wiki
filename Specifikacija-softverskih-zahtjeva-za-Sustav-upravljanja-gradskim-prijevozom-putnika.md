@@ -29,3 +29,10 @@ smanjenje administrativnih troškova i vremena itd.
 ### Definicije, akronimi i skraćenice
 Kako bi se ovaj dokument mogao ispravno razumjeti, važno je znati što je to gradski prijevoz putnika. Odnosi se na organizirani prijevoz putnika unutar grada te njegovih okolnih područja. Isto tako važno je poznavati pojmove kao što su autobusna linija, autobusna stanica, vozni red te tko su korisnici samog softverskog rješenja. Autobusna linija je ruta kojom se autobus kreće, uključujući autobusne stanice na toj ruti. S druge strane, autobusne stanice su mjesta, odnosno lokacije na kojima putnici ulaze ili izlaze i autobusa. Vozni red je raspored polazaka autobusa na pojedinim linijama. Korisnici softverskog rješenja su zaposlenici tvrtke za prijevoz te putnici gradskog prijevoza.
 **CityLink** naziv je za softversko rješenje koje će digitalizirati poslovne procese tvrtke za gradski prijevoz kojim će se ubrzati sav poslovni proces te unaprijediti kvaliteta usluge prijevoza.
+<br>Neki od akronima koje je važno poznavati u kontekstu ovog dokumenta su:
+* AP - Autobusni prijevoz
+* GPS - Global Positioning System (Globalni pozicijski sustav)
+* API - Application Programming Interface (Programsko sučelje aplikacije)
+* UI - User Interface (Korisničko sučelje)
+* UX - User Experience (Korisničko iskustvo)
+
