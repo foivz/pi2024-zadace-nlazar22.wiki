@@ -217,6 +217,7 @@ Izvor/porijeklo| Uprava AP-a
 ***
 
 ### Dinamika realizacije zahtjeva (engl. Apportioning of requirements)
+Svih 10 funkcionalnih zahtjeva bit će realizirano u inicijalnoj verziji softvera, no postoje neki zahtjevi koje sam već prije naveo kao što su kreiranje personaliziranih preporuka na temelju učestalosti korištenja određenih autobusnih linija i mogućnost odabira putnika kojoj kategoriji pripada (dijete, student, umirovljenik i sl.) radi određenih privilegija te bi se ti zahtjevi realizirali u budućnosti.
 
 ## NEFUNKCIONALNI ZAHTJEVI
 ### Izgled softvera
