@@ -63,6 +63,28 @@ Glavne funkcije koje "CityLink sadrži:
 * Analiza točnosti i kašnjenja - sustav pruža statističke podatke o točnosti polazaka autobusa s različitih stanica te o prosječnim kašnjenjima.
 
 ### Karakteristike korisnika
+Grupe/uloge korisnika za koje se očekuje da će koristiti softversko rješenje:
+1. Administratori:
+* Osobe koje su odgovorne za upravljanje "CityLink" sustavom.
+* Posjeduju napredno tehničko znanje i iskustvo u radu s softverskim sustavima.
+* Mogu mijenjati vremenske rasporede vožnje, uključujući promjene u polascima, dolascima i frekvenciji vožnje.
+* Koriste izvještaje o rasporedu vožnje i povratne informacije putnika radi praćenja zadovoljstva korisnika i identificiranja mjesta za poboljšanje.
+
+2. Zaposlenici tvrtke za prijevoz:
+* Osoblje tvrtke koristi "CityLink" za upravljanje vozilima, stanicama, linijama i voznom tablicom.
+* Imaju različite razine računalne pismenosti.
+* Koriste izvještaje o rasporedu vožnje za organizaciju voznog parka, stanica i linija.
+
+3. Putnici gradskog prijevoza:
+* Koriste "CityLink" za pregled rasporeda vožnje, cijena karata i za davanje povratnih informacija i pritužbi.
+* Mogu biti različitih dobnih skupina i razina tehničke pismenosti.
+* Koriste aplikaciju za praćenje vremenskih rasporeda i slanje povratnih informacija putem sustava.
+
+4. Vanjski suradnici i partneri:
+* Vanjski suradnici, poput dobavljača GPS usluga ili online bankarstva, mogu imati ograničen pristup određenim funkcionalnostima "CityLink" sustava.
+* Koriste sučelja i API-je za integraciju svojih usluga s "CityLink" sustavom.
+* Posjeduju napredno tehničko znanje o svojim uslugama i integraciji s drugim sustavima.
+
 ### Ograničenja
 ### Pretpostavke i ovisnosti
 ### Ostalo
