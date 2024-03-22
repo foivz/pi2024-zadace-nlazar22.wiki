@@ -33,10 +33,15 @@ Kako bi se ovaj dokument mogao ispravno razumjeti, važno je znati što je to gr
 * SRS - Software Requirements Specification (Specifikacija softverskih zahtjeva)
 * AP - Autobusni prijevoz
 * GPS - Global Positioning System (Globalni pozicijski sustav)
+* IT - Information Technology (Informatička tehnologija)
 * API - Application Programming Interface (Programsko sučelje aplikacije)
-* UI - User Interface (Korisničko sučelje)
-* UX - User Experience (Korisničko iskustvo)
 * GDPR - General Data Protection Regulation (Opća uredba o zaštiti podataka)
+* DBMS - Database Management System (Sustav za upravljanje bazom podataka)
+* IP - Internet Protocol
+* TCP - Transmission Control Protocol
+* TCP/IP - IP protocol suite (IP grupa protokola) 
+* NFC - Near Field Communication (Komunikacija bliskog polja)
+
 
 ### Reference
 Reference koje se koriste u dokumentu: 
@@ -50,3 +55,4 @@ U ostatku dokumenta govorit će se o Općenitom opisu CityLinka, konkretno o per
 
 ## OPĆENITI OPIS
 ### Perspektiva proizvoda
+Softversko rješenje "CityLink" predstavlja integrirani sustav upravljanja gradskim prijevozom putnika, koje će u potpunosti zamijeniti trenutni papirnati sustav. Ovo softversko rješenje nije potpuno neovisno, već će biti povezano s nekoliko povezanih sustava i vanjskih resursa radi efikasnog funkcioniranja. U kontekstu većeg sustava, "CityLink" će biti srž digitalne transformacije poslovanja tvrtke za gradski prijevoz. On će biti integriran s unutarnjim sustavima tvrtke, poput sustava za evidenciju radnog vremena, upravljanje flotom vozila i financijskog sustava za evidenciju prihoda od prodaje karata. Osim toga, "CityLink" će se integrirati s vanjskim sustavima kao što su GPS servisi za praćenje lokacije autobusa u stvarnom vremenu, online bankarstvo za kupnju karata te platforme za korisničku podršku i povratne informacije od putnika. Kao dio većeg sustava, "CityLink" će morati uskladiti svoje zahtjeve s cjelokupnim sustavom tvrtke za gradski prijevoz. To uključuje osiguranje kompatibilnosti s postojećom IT infrastrukturom, usklađivanje sa sigurnosnim standardima tvrtke te osiguranje interoperabilnosti s drugim softverskim rješenjima koja se koriste unutar tvrtke. Uz to, "CityLink" će koristiti vanjske resurse poput DBMS-a za pohranu i upravljanje podacima, operacijskih sustava za osnovno izvršavanje aplikacije te web servisa i API-ja za komunikaciju s vanjskim sustavima. Za praćenje lokacije autobusa u stvarnom vremenu, "CityLink" će se oslanjati na GPS sustave, dok će za online transakcije koristiti sigurne komunikacijske protokole kao što su TCP/IP. Interakcija s hardverom uključuje NFC tehnologiju za mobilno plaćanje karata putem pametnih telefona korisnika.
