@@ -18,5 +18,5 @@ Softversko rješenje se bavi digitalizacijom poslovnih procesa tvrtke koja se ba
 * Analizirat će točnost polazaka autobusa s različitih stanica te prosječna kašnjenja istih
 
 <br>Što "CityLink" neće raditi:
-* Pružanje personaliziranih preporuka korisnika neće biti dostupne
+* Pružati personalizirane preporuke za korisnika 
 * 
