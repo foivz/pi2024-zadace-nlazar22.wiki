@@ -15,6 +15,7 @@ Softversko rješenje se bavi digitalizacijom poslovnih procesa tvrtke koja se ba
 * Izrađivat će izvještaje o pritužbama i povratnim informacijama kako bi tvrtka pratila zadovoljstvo putnika te identificirala prostor za poboljšanje
 * Analizirat će najfrekventnije stanice, tj. statističke podatke za one stanice koje putnici najviše koriste
 * Analizirat će točnost polazaka autobusa s različitih stanica te prosječna kašnjenja istih
+
 <br>Što "CityLink" neće raditi:
 * Pružanje personaliziranih preporuka korisnika neće biti dostupne
 * 
