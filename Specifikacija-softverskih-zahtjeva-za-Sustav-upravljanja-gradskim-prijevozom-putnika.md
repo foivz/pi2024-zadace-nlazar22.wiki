@@ -30,6 +30,7 @@ smanjenje administrativnih troškova i vremena itd.
 Kako bi se ovaj dokument mogao ispravno razumjeti, važno je znati što je to gradski prijevoz putnika. Odnosi se na organizirani prijevoz putnika unutar grada te njegovih okolnih područja. Isto tako važno je poznavati pojmove kao što su autobusna linija, autobusna stanica, vozni red te tko su korisnici samog softverskog rješenja. Autobusna linija je ruta kojom se autobus kreće, uključujući autobusne stanice na toj ruti. S druge strane, autobusne stanice su mjesta, odnosno lokacije na kojima putnici ulaze ili izlaze i autobusa. Vozni red je raspored polazaka autobusa na pojedinim linijama. Korisnici softverskog rješenja su zaposlenici tvrtke za prijevoz te putnici gradskog prijevoza.
 **CityLink** naziv je za softversko rješenje koje će digitalizirati poslovne procese tvrtke za gradski prijevoz kojim će se ubrzati sav poslovni proces te unaprijediti kvaliteta usluge prijevoza.
 <br>Neki od akronima koje je važno poznavati u kontekstu ovog dokumenta su:
+* SRS - Software Requirements Specification (Specifikacija softverskih zahtjeva)
 * AP - Autobusni prijevoz
 * GPS - Global Positioning System (Globalni pozicijski sustav)
 * API - Application Programming Interface (Programsko sučelje aplikacije)
@@ -42,6 +43,7 @@ Reference koje se koriste u dokumentu:
 1. AP Varaždin - https://www.ap.hr/
 2. GPS - http://www.gps.gov/
 3. GDPR - https://gdpr-info.eu/
+4. SRS standard - IEEE Std 830-1998
 
 ### Struktura dokumenta
 U ostatku dokumenta govorit će se o Općenitom opisu CityLinka, konkretno o perspektivi proizvoda, funkciji proizvoda, karakteristici korisnika, ograničenju, pretpostavci i ovisnosti te nekim ostalim aspektima problemske domene i budućeg softverskog rješenja. Isto tako, naglasak će biti na funkcionalnim zahtjevima te dinamici njihove realizacije i nefunkcionalnim zahtjevima, konkretno, izgledu softvera, upotrebljivosti softvera, performansi softvera, izvođenju softvera i okruženja te sigurnosti i privatnosti. Na samom kraju dolaze skice zaslona, vizualizirane značajke vezano uz interakciju između krajnjeg korisnika i softveskog rješenja.
