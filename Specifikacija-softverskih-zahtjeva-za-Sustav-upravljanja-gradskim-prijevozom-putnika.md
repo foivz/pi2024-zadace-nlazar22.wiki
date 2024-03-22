@@ -114,11 +114,81 @@ Postoje pretpostavke i otvorena pitanja čiji naknadni ishodi mogu utjecaji na z
 
 Identifikator|FZ-1
 -------------|----
-Zahtjev|Korisnici će imati pravo kreirati svoj račun te odabrati svoj status (umirovljenik, student...)
-Obrazloženje|Ovisno je li korisnički račun od putnika ili zaposlenika, korisnik će imati različite funkcije
-Način provjere|Zaposlenici će imati drugačije sučelje sa drugačijim funkcijama od putnika i njihovih računa
-Prioritet[1-5]|1
-Izvor/porijeklo|Uprava AP-a
+Zahtjev|
+Obrazloženje|
+Način provjere|
+Prioritet[1-5]|
+Izvor/porijeklo|
+
+***
+
+Identifikator|FZ-2
+-------------|----
+Zahtjev|
+Obrazloženje|
+Način provjere|
+Prioritet[1-5]|
+Izvor/porijeklo|
+
+***
+
+Identifikator|FZ-3
+-------------|----
+Zahtjev|
+Obrazloženje|
+Način provjere|
+Prioritet[1-5]|
+Izvor/porijeklo|
+
+***
+
+Identifikator|FZ-4
+-------------|----
+Zahtjev|
+Obrazloženje|
+Način provjere|
+Prioritet[1-5]|
+Izvor/porijeklo|
+
+***
+
+Identifikator|FZ-5
+-------------|----
+Zahtjev|
+Obrazloženje|
+Način provjere|
+Prioritet[1-5]|
+Izvor/porijeklo|
+
+***
+
+Identifikator|FZ-6
+-------------|----
+Zahtjev|
+Obrazloženje|
+Način provjere|
+Prioritet[1-5]|
+Izvor/porijeklo|
+
+***
+
+Identifikator|FZ-7
+-------------|----
+Zahtjev|
+Obrazloženje|
+Način provjere|
+Prioritet[1-5]|
+Izvor/porijeklo|
+
+***
+
+Identifikator|FZ-8
+-------------|----
+Zahtjev|
+Obrazloženje|
+Način provjere|
+Prioritet[1-5]|
+Izvor/porijeklo|
 
 ***
 
