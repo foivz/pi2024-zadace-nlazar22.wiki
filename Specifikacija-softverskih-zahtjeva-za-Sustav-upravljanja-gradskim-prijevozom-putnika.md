@@ -109,6 +109,7 @@ Postoje pretpostavke i otvorena pitanja čiji naknadni ishodi mogu utjecaji na z
 4. Integracija s postojećim sustavima: Od samog početka očekuje se integracija "CityLinka" s postojećom IT infrastrukturom tvrtke za prijevoz i vanjskim sustavima, no tijekom implementacije softverskog rješenja može doći do određenih problema ili promjena u tim infrastrukturama što zahtijeva dodatne prilagodbe u integraciji.
 
 ### Ostalo
+Jedna od funkcionalnosti sustava je da prati broj putnika koji koristi određenu autobusnu liniju, ali još nije osmišljeno kako bi se svakom putniku moglo bilježiti koliko je puta putovao kojom autobusnom linijom te bi mu se na temelju toga mogle pružati personalizirane preporuke na temelju učestalosti korištenja određenih autobusnih linija.
 
 ## FUNKCIONALNI ZAHTJEVI
 
