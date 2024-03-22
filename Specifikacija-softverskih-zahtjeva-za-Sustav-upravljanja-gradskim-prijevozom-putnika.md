@@ -211,7 +211,7 @@ Identifikator|FZ-10
 Zahtjev| Analiza točnosti i kašnjenja polazaka i odlazaka vozila do određenih stanica
 Obrazloženje| Omogućava identifikaciju problema s točnošću rasporeda vožnje, identifikaciju čestih uzroka kašnjenja te olakšava donošenje odluka za poboljšanja usluge
 Način provjere| Generirati izvještaj o točnosti i kašnjenju dolazaka i polazaka vozila za odabrano razdoblje te provjeriti podudaraju li se stvarna vremena s planiranim vremenima te izračunati prosječno kašnjenje za odabrane linije i vremensko razdoblje
-Prioritet[1-5]| 3
+Prioritet[1-5]| 4
 Izvor/porijeklo| Uprava AP-a
 
 ***
