@@ -35,4 +35,15 @@ Kako bi se ovaj dokument mogao ispravno razumjeti, važno je znati što je to gr
 * API - Application Programming Interface (Programsko sučelje aplikacije)
 * UI - User Interface (Korisničko sučelje)
 * UX - User Experience (Korisničko iskustvo)
+* GDPR - General Data Protection Regulation (Opća uredba o zaštiti podataka)
 
+### Reference
+Reference koje se koriste u dokumentu: 
+1. AP Varaždin - https://www.ap.hr/
+2. GPS - http://www.gps.gov/
+3. GDPR - https://gdpr-info.eu/
+
+### Struktura dokumenta
+U ostatku dokumenta govorit će se o Općenitom opisu CityLinka, konkretno o perspektivi proizvoda, funkciji proizvoda, karakteristici korisnika, ograničenju, pretpostavci i ovisnosti te nekim ostalim aspektima problemske domene i budućeg softverskog rješenja. Isto tako, naglasak će biti na funkcionalnim zahtjevima te dinamici njihove realizacije i nefunkcionalnim zahtjevima, konkretno, izgledu softvera, upotrebljivosti softvera, performansi softvera, izvođenju softvera i okruženja te sigurnosti i privatnosti. Na samom kraju dolaze skice zaslona, vizualizirane značajke vezano uz interakciju između krajnjeg korisnika i softveskog rješenja.
+
+## OPĆENITI OPIS
