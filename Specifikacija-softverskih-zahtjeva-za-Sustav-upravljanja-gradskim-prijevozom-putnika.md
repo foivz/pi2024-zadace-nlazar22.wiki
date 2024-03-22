@@ -125,7 +125,7 @@ Izvor/porijeklo| Uprava AP-a
 
 Identifikator|FZ-2
 -------------|----
-Zahtjev| Statistike putovanja
+Zahtjev| Statistika putovanja
 Obrazloženje| Korisnici mogu pregledavati statističke podatke o broju putnika koji koriste određenu liniju u određenom vremenskom razdoblju.
 Način provjere| 
 Prioritet[1-5]| 5
