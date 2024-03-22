@@ -60,30 +60,30 @@ Glavne funkcije koje "CityLink sadrži:
 * Izrada izvještaja o rasporedu vožnje - korisnici mogu generirati izvještaje o rasporedu vožnje za sve autobusne linije, uključujući informacije o vremenima polaska, dolaska i trajanju putovanja
 * Izrada izvještaja o pritužbama i povratnim informacijama - korisnici mogu generirati izvještaje o pritužbama i povratnim informacijama putnika, omogućujući tvrtki da prati zadovoljstvo putnika i identificira područja za poboljšanje
 * Analiza najfrekventnijih stanica - sustav prikazuje statističke podatke o najfrekventnijim autobusnim stanicama na temelju broja putnika koji ih koriste
-* Analiza točnosti i kašnjenja - sustav pruža statističke podatke o točnosti polazaka autobusa s različitih stanica te o prosječnim kašnjenjima.
+* Analiza točnosti i kašnjenja - sustav pruža statističke podatke o točnosti polazaka autobusa s različitih stanica te o prosječnim kašnjenjima
 
 ### Karakteristike korisnika
 Grupe/uloge korisnika za koje se očekuje da će koristiti softversko rješenje:
 1. Administratori:
-* Osobe koje su odgovorne za upravljanje "CityLink" sustavom.
-* Posjeduju napredno tehničko znanje i iskustvo u radu s softverskim sustavima.
-* Mogu mijenjati vremenske rasporede vožnje, uključujući promjene u polascima, dolascima i frekvenciji vožnje.
-* Koriste izvještaje o rasporedu vožnje i povratne informacije putnika radi praćenja zadovoljstva korisnika i identificiranja mjesta za poboljšanje.
+* Osobe koje su odgovorne za upravljanje "CityLink" sustavom
+* Posjeduju napredno tehničko znanje i iskustvo u radu s softverskim sustavima
+* Mogu mijenjati vremenske rasporede vožnje, uključujući promjene u polascima, dolascima i frekvenciji vožnje
+* Koriste izvještaje o rasporedu vožnje i povratne informacije putnika radi praćenja zadovoljstva korisnika i identificiranja mjesta za poboljšanje
 
 2. Zaposlenici tvrtke za prijevoz:
-* Osoblje tvrtke koristi "CityLink" za upravljanje vozilima, stanicama, linijama i voznom tablicom.
-* Imaju različite razine računalne pismenosti.
-* Koriste izvještaje o rasporedu vožnje za organizaciju voznog parka, stanica i linija.
+* Osoblje tvrtke koristi "CityLink" za upravljanje vozilima, stanicama, linijama i voznom tablicom
+* Imaju različite razine računalne pismenosti
+* Koriste izvještaje o rasporedu vožnje za organizaciju voznog parka, stanica i linija
 
 3. Putnici gradskog prijevoza:
-* Koriste "CityLink" za pregled rasporeda vožnje, cijena karata i za davanje povratnih informacija i pritužbi.
-* Mogu biti različitih dobnih skupina i razina tehničke pismenosti.
-* Koriste aplikaciju za praćenje vremenskih rasporeda i slanje povratnih informacija putem sustava.
+* Koriste "CityLink" za pregled rasporeda vožnje, cijena karata i za davanje povratnih informacija i pritužbi
+* Mogu biti različitih dobnih skupina i razina tehničke pismenosti
+* Koriste aplikaciju za praćenje vremenskih rasporeda i slanje povratnih informacija putem sustava
 
 4. Vanjski suradnici i partneri:
-* Vanjski suradnici, poput dobavljača GPS usluga ili online bankarstva, mogu imati ograničen pristup određenim funkcionalnostima "CityLink" sustava.
-* Koriste sučelja i API-je za integraciju svojih usluga s "CityLink" sustavom.
-* Posjeduju napredno tehničko znanje o svojim uslugama i integraciji s drugim sustavima.
+* Vanjski suradnici, poput dobavljača GPS usluga ili online bankarstva, mogu imati ograničen pristup određenim funkcionalnostima "CityLink" sustava
+* Koriste sučelja i API-je za integraciju svojih usluga s "CityLink" sustavom
+* Posjeduju napredno tehničko znanje o svojim uslugama i integraciji s drugim sustavima
 
 ### Ograničenja
 Ograničenja koja utječu na razvoj softverskog rješenja za Sustav upravljanja gradskim prijevozom putnika su:
@@ -102,6 +102,11 @@ Ograničenja koja utječu na razvoj softverskog rješenja za Sustav upravljanja 
 * Potreba za visokom pouzdanošću i stabilnošću sustava
 
 ### Pretpostavke i ovisnosti
+Postoje pretpostavke i otvorena pitanja čiji naknadni ishodi mogu utjecaji na zahtjeve navedene u ovom dokumentu, a to su:
+1. Ovisnost o vanjskim uslugama: Kako "CityLink" koristi vanjske usluge kao što su GPS za praćenje lokacije autobusa i online bankarstvo za prodaju karata, iako računamo na njihovu stabilnost, postoji mogućnost nedostupnosti tih servisa što bi rezultiralo uvođenjem alternativnih strategija i prilagodba u softveru. 
+2. Tehnička kompatibilnost: Pretpostavka je da će "CityLink" biti kompatibilan s različitim platformama i uređajima, no kako se nove tehnologije razvijaju te standardi mijenjaju, moguće su promjene u zahtjevima za kompatibilnošću, što bi moglo uzrokovati prilagodbe ili nadogradnje softvera.
+3. Promjene u zakonodavstvu: Očekuje se stabilnost trenutnih zakonskih zahtjeva tijekom razvoja i implementacije "CityLinka", no postoji mogućnost da dođe do promjena npr. GDPR-a ili popisa o fiskalizaciji te će biti potrebno softver što prije prilagoditi tome kako bi ostao u skladu s novim zakonima.
+4. Integracija s postojećim sustavima: Od samog početka očekuje se integracija "CityLinka" s postojećom IT infrastrukturom tvrtke za prijevoz i vanjskim sustavima, no tijekom implementacije softverskog rješenja može doći do određenih problema ili promjena u tim infrastrukturama što zahtijeva dodatne prilagodbe u integraciji.
 
 ### Ostalo
 
