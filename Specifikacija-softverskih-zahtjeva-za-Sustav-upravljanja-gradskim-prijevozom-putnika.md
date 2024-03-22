@@ -11,7 +11,7 @@ Softversko rješenje se bavi digitalizacijom poslovnih procesa tvrtke koja se ba
 * Prikazivat će raspored vožnje po linijama, vrijeme polaska i dolaska sa svake stanice
 * Statistički će izračunati broj putnika koji koriste određenu liniju bit će dostupa
 * Prikazivat će cijene karata za različite linije ili relacije koje će biti dostupne za kupnju putem online bankarstva ili slično
-* Ažurirat će informacije o vremenskim rasporedima vožnji od strane administratora bit će dostupne korisnicima
+* Ažurirat će informacije o vremenskim rasporedima vožnji od strane administratora
 * Izrađivat će izvještaje o rasporedu vožnje za sve autobusne linije, što uključuje vrijeme polaska, dolaska i trajanje putovanja
 * Izrađivat će izvještaje o pritužbama i povratnim informacijama kako bi tvrtka pratila zadovoljstvo putnika te identificirala prostor za poboljšanje
 * Analizirat će najfrekventnije stanice, tj. statističke podatke za one stanice koje putnici najviše koriste
@@ -19,4 +19,8 @@ Softversko rješenje se bavi digitalizacijom poslovnih procesa tvrtke koja se ba
 
 <br>Što "CityLink" neće raditi:
 * Pružati personalizirane preporuke za korisnika 
-* 
+* Imati funkcionalnosti za sigurnosno nadziranje vozila ili putnika
+* Automatski kreirati nove linije ili rute
+
+Dobrobiti i unaprjeđenja koja očekujemo da će softversko rješenje donijeti su povećana efikasnost i točnost u vođenju poslovnih procesa, Poboljšana usluga za krajnje korisnike putem bolje organizacije i praćenja vozila, 
+smanjenje administrativnih troškova i vremena itd.
