@@ -86,7 +86,25 @@ Grupe/uloge korisnika za koje se očekuje da će koristiti softversko rješenje:
 * Posjeduju napredno tehničko znanje o svojim uslugama i integraciji s drugim sustavima.
 
 ### Ograničenja
+Ograničenja koja utječu na razvoj softverskog rješenja za Sustav upravljanja gradskim prijevozom putnika su:
+1. Zakonski i regulativni zahtjevi:
+* Usklađenost s GDPR-om i drugim zakonima o zaštiti podataka
+* Ograničenja propisana fiskalizacijom i digitalnim plaćanjem karata
+
+2. Tehnička ograničenja:
+* Potreba za prilagodbom različitim platformama i uređajima
+
+3. Integracija s postojećim sustavima:
+* Kompatibilnost s IT infrastrukturom tvrtke za prijevoz
+* Integracija s vanjskim sustavima poput GPS-a i online bankarstva
+
+4. Pouzdanost:
+* Potreba za visokom pouzdanošću i stabilnošću sustava
+
+Ova ograničenja su ključna za razvoj softverskog rješenja "CityLink", kako bi se osiguralo da zadovoljava sve relevantne propise i tehničke standarde te da daje dojam pouzdanosti.
+
 ### Pretpostavke i ovisnosti
+
 ### Ostalo
 
 ## FUNKCIONALNI ZAHTJEVI
