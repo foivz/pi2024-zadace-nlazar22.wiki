@@ -115,81 +115,81 @@ Jedna od funkcionalnosti sustava je da prati broj putnika koji koristi određenu
 
 Identifikator|FZ-1
 -------------|----
-Zahtjev|
-Obrazloženje|
-Način provjere|
-Prioritet[1-5]|
-Izvor/porijeklo|
+Zahtjev| Prikaz rasporeda vožnje po linijama
+Obrazloženje| Korisnici mogu pregledavati raspored vožnje za svaku autobusnu liniju, uključujući vremena polaska i dolaska na svakoj stanici.
+Način provjere| 
+Prioritet[1-5]| 4
+Izvor/porijeklo| Uprava AP-a
 
 ***
 
 Identifikator|FZ-2
 -------------|----
-Zahtjev|
-Obrazloženje|
-Način provjere|
-Prioritet[1-5]|
-Izvor/porijeklo|
+Zahtjev| Statistike putovanja
+Obrazloženje| Korisnici mogu pregledavati statističke podatke o broju putnika koji koriste određenu liniju u određenom vremenskom razdoblju.
+Način provjere| 
+Prioritet[1-5]| 5
+Izvor/porijeklo| Uprava AP-a
 
 ***
 
 Identifikator|FZ-3
 -------------|----
-Zahtjev|
-Obrazloženje|
-Način provjere|
-Prioritet[1-5]|
-Izvor/porijeklo|
+Zahtjev| Prikaz cijena karata
+Obrazloženje| Korisnici mogu vidjeti cijene karata za različite linije ili relacije kako bi se informirali o troškovima putovanja.
+Način provjere| 
+Prioritet[1-5]| 3
+Izvor/porijeklo| Uprava AP-a
 
 ***
 
 Identifikator|FZ-4
 -------------|----
-Zahtjev|
-Obrazloženje|
-Način provjere|
-Prioritet[1-5]|
-Izvor/porijeklo|
+Zahtjev| Ažuriranje informacija o vremenskim rasporedima
+Obrazloženje| Administratori mogu unositi promjene u vremenskim rasporedima vožnje, uključujući promjene u polascima, dolascima ili frekvenciji vožnje na određenoj liniji.
+Način provjere| 
+Prioritet[1-5]| 2
+Izvor/porijeklo| Direktor AP-a
 
 ***
 
 Identifikator|FZ-5
 -------------|----
-Zahtjev|
-Obrazloženje|
-Način provjere|
-Prioritet[1-5]|
-Izvor/porijeklo|
+Zahtjev| Izrada izvještaja o rasporedu vožnje
+Obrazloženje| Korisnici mogu generirati izvještaje o rasporedu vožnje za sve autobusne linije, uključujući informacije o vremenima polaska, dolaska i trajanju putovanja.
+Način provjere| 
+Prioritet[1-5]| 1
+Izvor/porijeklo| Uprava AP-a
 
 ***
 
 Identifikator|FZ-6
 -------------|----
-Zahtjev|
-Obrazloženje|
-Način provjere|
-Prioritet[1-5]|
-Izvor/porijeklo|
+Zahtjev| Izrada izvještaja o pritužbama i povratnim informacijama
+Obrazloženje| Korisnici mogu generirati izvještaje o pritužbama i povratnim informacijama putnika, omogućujući tvrtki da prati zadovoljstvo putnika i identificira područja za poboljšanje.
+Način provjere| 
+Prioritet[1-5]| 2
+Izvor/porijeklo| Uprava AP-a
 
 ***
 
 Identifikator|FZ-7
 -------------|----
-Zahtjev|
-Obrazloženje|
-Način provjere|
-Prioritet[1-5]|
-Izvor/porijeklo|
+Zahtjev| Analiza najfrekventnijih stanica
+Obrazloženje| Sustav prikazuje statističke podatke o najfrekventnijim autobusnim stanicama na temelju broja putnika koji ih koriste.
+Način provjere| 
+Prioritet[1-5]| 3
+Izvor/porijeklo| Uprava AP-a
 
 ***
 
 Identifikator|FZ-8
 -------------|----
-Zahtjev|
-Obrazloženje|
+Zahtjev| Analiza točnosti i kašnjenja
+Obrazloženje| Sustav pruža statističke podatke o točnosti polazaka autobusa s različitih stanica te o prosječnim kašnjenjima.
 Način provjere|
-Prioritet[1-5]|
-Izvor/porijeklo|
+Prioritet[1-5]| 3
+Izvor/porijeklo| Uprava AP-a
 
 ***
 
