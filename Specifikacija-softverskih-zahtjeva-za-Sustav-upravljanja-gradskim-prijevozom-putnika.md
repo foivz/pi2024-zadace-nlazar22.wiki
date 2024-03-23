@@ -148,7 +148,7 @@ Izvor/porijeklo| Uprava AP-a
 
 Identifikator|FZ-4
 -------------|----
-Zahtjev| Prikaz cijena karata za javni prijevoz, uz mogućnost filtriranja po vrsti karte i razdoblju putovanja
+Zahtjev| Prikaz cijena karata za javni prijevoz
 Obrazloženje| Prikaz cijena karata ključan je za korisnike kako bi im pružio informacije o troškovima putovanja i omogućio planiranje financija
 Način provjere| Prikazane cijene odabranih karti trebale bi biti točne i odgovarati stvarnim tarifama koje se primjenjuju u sustavu
 Prioritet[1-5]| 2
