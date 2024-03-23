@@ -217,15 +217,24 @@ Izvor/porijeklo| Uprava AP-a
 ***
 
 ### Dinamika realizacije zahtjeva (engl. Apportioning of requirements)
-Svih deset funkcionalnih zahtjeva bit će realizirano u inicijalnoj verziji softvera, no postoje neki zahtjevi koji su već prije navedeni kao što su kreiranje personaliziranih preporuka na temelju učestalosti korištenja određenih autobusnih linija i mogućnost odabira putnika kojoj kategoriji pripada (dijete, student, umirovljenik i sl.) radi određenih privilegija te bi se ti zahtjevi realizirali u budućnosti.
+Svih 10 funkcionalnih zahtjeva bit će realizirano u inicijalnoj verziji softvera, no postoje neki zahtjevi koji su već prije navedeni kao što su kreiranje personaliziranih preporuka na temelju učestalosti korištenja određenih autobusnih linija i mogućnost odabira putnika kojoj kategoriji pripada (dijete, student, umirovljenik i sl.) radi određenih privilegija te bi se ti zahtjevi realizirali u budućnosti.
 
 ## NEFUNKCIONALNI ZAHTJEVI
 ### Izgled softvera
+NFZ-1 Kontrast boja
+* Kako bi se osigurala optimalna čitljivost i vidljivost elemenata unutar sučelja softvera, potreban je odgovarajući kontrast boja. Elementi kao što su tekst, pozadina i grafički elementi moraju se jasno razlikovati pa je bitno odabrati boje koje se koriste s obzirom na njihov kontrast.
+NFZ-2 Moderan stil
+* Potrebno je implementirati moderno i intuitivno korisničko sučelje. Pod tim se podrazumijevaju korištenje suvremenog dizajna koji održava najnovije trendove i standarde u industriji. Isto tako, treba biti lako razumljivo korisnicima, da im omogućava brzo snalaženje i efikasnost obavljanja zadataka unutar aplikacije.
 ### Upotrebljivost softvera
+NFZ-3 Brz unos podataka, jednostavna navigacija i višejezičnost
+* Prilikom korištenja softvera, korisnik će imati mogućnost brzog unosa podataka. S obzirom na kvalitetu te istovremenu jednostavnost samog softvera, lakoća pamćenja opcija softvera bit će jedna od karakteristika softvera koja će poboljšavati iskustvo korisnika. Dodatno, korisnicima će biti omogućen odabir jezika na kojem želi koristiti aplikaciju, a ponuđeni jezici će biti: hrvatski, engleski i njemački.
 ### Performanse softvera
+NFZ-4 Stabilnost softvera
+* Softver mora održavati visoku razinu stabilnosti i pouzdanosti u svom radu. Važno je smanjiti učestalost pada sustava i neočekivanih ponašanja koja bi mogla negativno utjecati na iskustvo korisnika. Stabilnost se odnosi na sposobnost softvera da kontinuirano pruža očekivane funkcionalnosti bez prekida ili grešaka koje bi mogle dovesti do gubitka podataka ili frustracije kod korisnika.
 ### Izvođenja softvera i okruženje
+
 ### Sigurnost i privatnost
 ### Ostalo
-Ne postoje dodatni nefunkcionalni zahtjevi, već su svi navedeni prije.
+Što se tiče dodatnih funkcionalnih zahtjeva, postoji mogućnost implementacije da postoji u budućnosti više od 3 jezika za odabrati unutar aplikacije, no u inicijalnoj verziji bit će dostupna samo već 3 navedena jezika.
 
 ## SKICE ZASLONA
