@@ -128,7 +128,7 @@ Izvor/porijeklo| Uprava AP-a
 
 Identifikator|FZ-2
 -------------|----
-Zahtjev| Prikaz rasporeda vožnje po linijama, uz mogućnost filtriranja po odabranim linijama i vremenskim intervalima
+Zahtjev| Prikaz rasporeda vožnji po linijama, uz mogućnost filtriranja po odabranim linijama i vremenskim intervalima
 Obrazloženje| Prikaz rasporeda vožnje po linijama ključan je za putnike kako bi im pružio informacije o planiranim dolascima i polascima vozila, što im omogućava bolje planiranje putovanja
 Način provjere| Korisnik će odabrati željenu liniju i vremenski interval te provjeriti prikazani raspored. Prikazani raspored trebao bi točno odražavati planirane dolaske i polaske vozila za odabrane linije i vremenski interval
 Prioritet[1-5]| 2
