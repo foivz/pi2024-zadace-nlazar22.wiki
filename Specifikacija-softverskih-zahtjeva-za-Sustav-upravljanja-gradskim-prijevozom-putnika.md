@@ -223,7 +223,7 @@ Svih 10 funkcionalnih zahtjeva bit će realizirano u inicijalnoj verziji softver
 ### Izgled softvera
 NFZ-1 Kontrast boja
 * Kako bi se osigurala optimalna čitljivost i vidljivost elemenata unutar sučelja softvera, potreban je odgovarajući kontrast boja. Elementi kao što su tekst, pozadina i grafički elementi moraju se jasno razlikovati pa je bitno odabrati boje koje se koriste s obzirom na njihov kontrast.
-NFZ-2 Moderan stil
+<br>NFZ-2 Moderan stil
 * Potrebno je implementirati moderno i intuitivno korisničko sučelje. Pod tim se podrazumijevaju korištenje suvremenog dizajna koji održava najnovije trendove i standarde u industriji. Isto tako, treba biti lako razumljivo korisnicima, da im omogućava brzo snalaženje i efikasnost obavljanja zadataka unutar aplikacije.
 ### Upotrebljivost softvera
 NFZ-3 Brz unos podataka, jednostavna navigacija i višejezičnost
