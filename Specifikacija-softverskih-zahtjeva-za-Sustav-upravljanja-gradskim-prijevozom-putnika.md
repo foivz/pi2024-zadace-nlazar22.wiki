@@ -140,7 +140,7 @@ Identifikator|FZ-3
 -------------|----
 Zahtjev| Generiranje statističkih podataka o putovanjima, uključujući informacije o broju putnika, prosječnoj popunjenosti vozila, najčešćim destinacijama i slično
 Obrazloženje| Podaci pomažu u donošenju odluka vezanih za nadogradnju sustava, raspored vožnje i pružanje dodatnih usluga
-Način provjere| Generirati statističke izvještaje za određeni vremenski period (npr. mjesec) koji će sadržavati relevantne informacije o putovanjima.
+Način provjere| Generirati statističke izvještaje za određeni vremenski period (npr. mjesec) koji će sadržavati relevantne informacije o putovanjima
 Prioritet[1-5]| 3
 Izvor/porijeklo| Uprava AP-a
 
@@ -159,7 +159,7 @@ Izvor/porijeklo| Uprava AP-a
 Identifikator|FZ-5
 -------------|----
 Zahtjev| Online kupnja karata za javni prijevoz, uz mogućnost odabira vrste karte, broja karata, razdoblja putovanja te sigurnog plaćanja
-Obrazloženje| Ova funkcionalnost olakšava i ubrzava korisnicima planiranje putovanja i poboljšava njihovo iskustvo s uslugom javnog prijevoza.
+Obrazloženje| Ova funkcionalnost olakšava i ubrzava korisnicima planiranje putovanja i poboljšava njihovo iskustvo s uslugom javnog prijevoza
 Način provjere| Simulirati online kupnju karte kroz korisničko sučelje sustava
 Prioritet[1-5]| 2
 Izvor/porijeklo| Uprava AP-a
@@ -168,7 +168,7 @@ Izvor/porijeklo| Uprava AP-a
 
 Identifikator|FZ-6
 -------------|----
-Zahtjev| Ažuriranje informacija o vremenskim rasporedima, uz mogućnost promjene dolazaka i polazaka vozila, kao i dodavanje ili brisanje ruta.
+Zahtjev| Ažuriranje informacija o vremenskim rasporedima, uz mogućnost promjene dolazaka i polazaka vozila, kao i dodavanje ili brisanje ruta
 Obrazloženje| Zaposlenici trebaju imati mogućnost brze intervencije kako bi odgovorili na promjene u operativnim uvjetima, poput radova na cestama, prometnih gužvi ili izvanrednih događaja
 Način provjere| Administrator će koristiti sučelje za ažuriranje rasporeda vožnje, izvršiti promjene u dolascima i polascima vozila te dodati ili izbrisati rute te će korisnik preko svog sučelja provjeriti poklapaju li se promjene
 Prioritet[1-5]| 1
@@ -217,7 +217,7 @@ Izvor/porijeklo| Uprava AP-a
 ***
 
 ### Dinamika realizacije zahtjeva (engl. Apportioning of requirements)
-Svih 10 funkcionalnih zahtjeva bit će realizirano u inicijalnoj verziji softvera, no postoje neki zahtjevi koje sam već prije naveo kao što su kreiranje personaliziranih preporuka na temelju učestalosti korištenja određenih autobusnih linija i mogućnost odabira putnika kojoj kategoriji pripada (dijete, student, umirovljenik i sl.) radi određenih privilegija te bi se ti zahtjevi realizirali u budućnosti.
+Svih deset funkcionalnih zahtjeva bit će realizirano u inicijalnoj verziji softvera, no postoje neki zahtjevi koji su već prije navedeni kao što su kreiranje personaliziranih preporuka na temelju učestalosti korištenja određenih autobusnih linija i mogućnost odabira putnika kojoj kategoriji pripada (dijete, student, umirovljenik i sl.) radi određenih privilegija te bi se ti zahtjevi realizirali u budućnosti.
 
 ## NEFUNKCIONALNI ZAHTJEVI
 ### Izgled softvera
