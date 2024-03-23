@@ -233,9 +233,12 @@ NFZ-3 Brz unos podataka, jednostavna navigacija i višejezičnost
 NFZ-4 Stabilnost softvera
 * Softver mora održavati visoku razinu stabilnosti i pouzdanosti u svom radu. Važno je smanjiti učestalost pada sustava i neočekivanih ponašanja koja bi mogla negativno utjecati na iskustvo korisnika. Stabilnost se odnosi na sposobnost softvera da kontinuirano pruža očekivane funkcionalnosti bez prekida ili grešaka koje bi mogle dovesti do gubitka podataka ili frustracije kod korisnika.
 ### Izvođenja softvera i okruženje
-
+NFZ-5 Prilagodljivost okruženju
+* Softver mora pokazati sposobnost prilagođavanja različitim okruženjima u kojima se koristi. To obuhvaća različite uvjete u fizičkom okruženju kao što su buka, jaka svjetlost ili prisutnost prašine. Nadalje, softver treba biti kompatibilan s drugim postojećim sustavima s kojima može imati interakciju, kao što su različiti operacijski sustavi ili drugi softveri iz kojih prima ili šalje podatke.
 ### Sigurnost i privatnost
+NFZ-6 Redovito ažuriranje sigurnosnih mjera
+* Softver treba redovito osiguravati svoje sigurnosne mjere i provoditi ažuriranja kako bi održao sigurnost sustava, uključujući zaštitu od poznatih sigurnosnih propusta i ranjivosti. Ažuriranja bi trebala biti u skladu s najboljim praksama sigurnosti radi smanjenja rizika od mogućih prijetnji i neovlaštenog pristupa podacima.
 ### Ostalo
-Što se tiče dodatnih funkcionalnih zahtjeva, postoji mogućnost implementacije da postoji u budućnosti više od 3 jezika za odabrati unutar aplikacije, no u inicijalnoj verziji bit će dostupna samo već 3 navedena jezika.
+Što se tiče dodatnih funkcionalnih zahtjeva, postoji mogućnost implementacije da će u budućnosti postojati više od 3 jezika za odabrati unutar aplikacije, no u inicijalnoj verziji bit će dostupna samo već 3 navedena jezika.
 
 ## SKICE ZASLONA
