@@ -20,8 +20,8 @@ Softversko rješenje se bavi digitalizacijom poslovnih procesa tvrtke koja se ba
 
 <br>Što "CityLink" neće raditi:
 * Pružati personalizirane preporuke za korisnika 
-* Imati funkcionalnosti za sigurnosno nadziranje vozila ili putnika
 * Automatski kreirati nove linije ili rute
+* Omogućiti korisnicima rezervaciju točno određenog mjesta u autobusu
 
 Dobrobiti i unaprjeđenja koja očekujemo da će softversko rješenje donijeti su povećana efikasnost i točnost u vođenju poslovnih procesa, Poboljšana usluga za krajnje korisnike putem bolje organizacije i praćenja vozila, 
 smanjenje administrativnih troškova i vremena itd.
@@ -239,6 +239,6 @@ NFZ-5 Prilagodljivost okruženju
 NFZ-6 Redovito ažuriranje sigurnosnih mjera
 * Softver treba redovito osiguravati svoje sigurnosne mjere i provoditi ažuriranja kako bi održao sigurnost sustava, uključujući zaštitu od poznatih sigurnosnih propusta i ranjivosti. Ažuriranja bi trebala biti u skladu s najboljim praksama sigurnosti radi smanjenja rizika od mogućih prijetnji i neovlaštenog pristupa podacima.
 ### Ostalo
-Što se tiče dodatnih funkcionalnih zahtjeva, postoji mogućnost implementacije da će u budućnosti postojati više od 3 jezika za odabrati unutar aplikacije, no u inicijalnoj verziji bit će dostupna samo već 3 navedena jezika.
+Što se tiče dodatnih funkcionalnih zahtjeva, postoji mogućnost implementacije da će u budućnosti postojati više od 3 jezika za odabrati unutar aplikacije, no u inicijalnoj verziji bit će dostupna samo već 3 prije navedena jezika.
 
 ## SKICE ZASLONA
