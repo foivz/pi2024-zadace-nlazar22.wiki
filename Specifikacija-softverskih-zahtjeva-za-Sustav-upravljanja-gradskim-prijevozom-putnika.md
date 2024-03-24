@@ -59,7 +59,8 @@ Glavne funkcije koje "CityLink sadrži:
 *Kreiranje korisničkog računa za putnika/zaposlenika - sustav će prilagoditi dostupne funkcionalnosti ovisno o tome je li račun kreirao putnik ili zaposlenik, omogućujući korisnicima pristup specifičnim opcijama prema njihovoj poziciji
 * Prikaz rasporeda vožnje - korisnici mogu pregledavati raspored vožnje za svaku autobusnu liniju, uključujući vremena polaska i dolaska na svakoj stanici
 * Statistike putovanja - korisnici mogu pregledavati statističke podatke o broju putnika koji koriste određenu liniju u određenom vremenskom razdoblju
-* Prikaz cijena karata - korisnici mogu vidjeti cijene karata za različite linije ili relacije kako bi se informirali o troškovima putovanja
+* Prikaz cijena te kupnja karata online - korisnici mogu vidjeti cijene karata za različite linije ili relacije kako bi se informirali o troškovima putovanja te online putem mogu kupiti te iste karte
+* Davanje povratnih informacija - sustav će omogućiti davanje povratnih informacija putnika
 * Ažuriranje informacija o vremenskim rasporedima - administratori mogu unositi promjene u vremenskim rasporedima vožnje, uključujući promjene u polascima, dolascima ili frekvenciji vožnje na određenoj liniji
 * Izrada izvještaja o rasporedu vožnje - korisnici mogu generirati izvještaje o rasporedu vožnje za sve autobusne linije, uključujući informacije o vremenima polaska, dolaska i trajanju putovanja
 * Izrada izvještaja o pritužbama i povratnim informacijama - korisnici mogu generirati izvještaje o pritužbama i povratnim informacijama putnika, omogućujući tvrtki da prati zadovoljstvo putnika i identificira područja za poboljšanje
