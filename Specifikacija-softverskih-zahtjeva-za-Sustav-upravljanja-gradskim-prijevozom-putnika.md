@@ -158,7 +158,7 @@ Izvor/porijeklo| Uprava AP-a
 
 Identifikator|FZ-5
 -------------|----
-Zahtjev| Online kupnja karata za javni prijevoz, uz mogućnost odabira vrste karte, broja karata, razdoblja putovanja te sigurnog plaćanja
+Zahtjev| Online kupnja karata za javni prijevoz, uz mogućnost odabira broja karata te sigurnog plaćanja
 Obrazloženje| Ova funkcionalnost olakšava i ubrzava korisnicima planiranje putovanja i poboljšava njihovo iskustvo s uslugom javnog prijevoza
 Način provjere| Simulirati online kupnju karte kroz korisničko sučelje sustava
 Prioritet[1-5]| 2
