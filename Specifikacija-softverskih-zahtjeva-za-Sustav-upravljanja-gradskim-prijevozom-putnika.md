@@ -255,12 +255,13 @@ NFZ-6 Redovito ažuriranje sigurnosnih mjera
 
 ## SKICE ZASLONA
 ### Kreiranje korisničkog računa/prijava u postojeći korisnički račun
-![Kreiranje korisničkog računa_prijava HR](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/5f28f127-68ce-48a4-af39-d533ec0625af)
+![Kreiranje korisničkog računa_prijava u postojeći račun](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/f825966e-4cd8-4265-abd4-964acee8eb85)
 ### Prikaz rasporeda vožnji po linijama, prikaz cijena karata
-![Raspored vožnji po linijama_prikaz cijena karata](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/24cce846-fa97-48d5-b6b5-9e9821b9dcf0)
+![Raspored vožnji po linijama_prikaz cijena karti](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/f4b8f6a4-9231-404e-85b6-c3a50c6bd2d3)
 ### Online kupnja karata za javni prijevoz
-![Kupnja karata](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/7de1506c-7e32-4d4c-be9c-4f030cb1e5a9)
+![Kupnja karata](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/7d8a9a15-adae-49ae-a1e2-f269154230e3)
 ### Davanje povratnih informacija korisnika
-![Povratna informacija korisnika](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/330ecf49-9ac6-4742-9872-1f7a00a4e23e)
+![Povratna informacija korisnika](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/0762afe2-631e-4cd2-a98d-654f5b044871)
 ### Ažuriranje informacija o vremenskim rasporedima
-![Ažuriranje informacija o vremenskim rasporedima](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/5b5ffe5e-2539-4b86-8a84-4b6e5c95f18d)
+![Ažuriranje informacija o vremenskim rasporedima](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/78b4da4b-057e-4410-961e-eaea2f3ccbfc)
+
