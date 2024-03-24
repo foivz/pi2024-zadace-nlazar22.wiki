@@ -251,6 +251,6 @@ NFZ-5 Prilagodljivost okruženju
 NFZ-6 Redovito ažuriranje sigurnosnih mjera
 * Softver treba redovito osiguravati svoje sigurnosne mjere i provoditi ažuriranja kako bi održao sigurnost sustava, uključujući zaštitu od poznatih sigurnosnih propusta i ranjivosti. Ažuriranja bi trebala biti u skladu s najboljim praksama sigurnosti radi smanjenja rizika od mogućih prijetnji i neovlaštenog pristupa podacima.
 ### Ostalo
-Što se tiče dodatnih funkcionalnih zahtjeva, postoji mogućnost implementacije da će u budućnosti postojati više od 3 jezika za odabrati unutar aplikacije, no u inicijalnoj verziji bit će dostupna samo već 3 prije navedena jezika.
+Što se tiče dodatnih funkcionalnih zahtjeva, u budućnosti će postojati više od 3 jezika za odabrati unutar aplikacije, no u inicijalnoj verziji bit će dostupna samo već 3 prije navedena jezika.
 
 ## SKICE ZASLONA
