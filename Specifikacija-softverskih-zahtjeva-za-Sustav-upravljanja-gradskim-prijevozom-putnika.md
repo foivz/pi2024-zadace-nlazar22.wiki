@@ -263,4 +263,4 @@ NFZ-6 Redovito ažuriranje sigurnosnih mjera
 ### Davanje povratnih informacija korisnika
 ![Povratna informacija korisnika](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/7f2c145a-29c9-4a02-a596-dd05f898c677)
 ### Ažuriranje informacija o vremenskim rasporedima
-![Ažuriranje informacija o vremenskim rasporedima](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/65684994-4858-4572-a98d-341b93db0adb)
+![Ažuriranje informacija o vremenskim rasporedima](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/5b5ffe5e-2539-4b86-8a84-4b6e5c95f18d)
