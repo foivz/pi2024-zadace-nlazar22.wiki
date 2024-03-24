@@ -254,3 +254,10 @@ NFZ-6 Redovito ažuriranje sigurnosnih mjera
 Što se tiče dodatnih funkcionalnih zahtjeva, u budućnosti će postojati više od 3 jezika za odabrati unutar aplikacije, no u inicijalnoj verziji bit će dostupna samo već 3 prije navedena jezika.
 
 ## SKICE ZASLONA
+![Kreiranje korisničkog računa_prijava HR](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/5f28f127-68ce-48a4-af39-d533ec0625af)
+Prva skica zaslona prikazuje funkcionalni zahtjev (FZ-1) koji se odnosi na mogućnost kreiranja računa korisnika, a ako korisnik već ima korisnički račun izrađen, ima mogućnost prijave s tim korisničkim računom. Isto tako, ovisno o tome radi li se o korisničkom računu putnika ili zaposlenika, nakon prijave imaju mogućnost na različite funkcionalnosti.
+
+![Raspored vožnji po linijama_prikaz cijena karata](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/24cce846-fa97-48d5-b6b5-9e9821b9dcf0)
+<br>Iduća skica zaslona prikazuje funkcionalni zahtjev (FZ-2) koji predstavlja raspored vožnji po linijama. Zamišljeno je da korisnik odabere datum polaska te mjesto polaska i mjesto dolaska i pritisne "Traži". Na temelju odabranog datuma te mjesta polaska i dolaska, pojavljuju se sve linije dostupne za taj dan te njihovo vrijeme polaska i vrijeme dolaska. Pošto se radi o gradskom prijevozu, sve linije idu istim stanicama, no imaju različito vrijeme polaska i dolaska. Isto tako, vidljive su i cijene karata za svaku od ponuđenih linija što je predstavljeno u jednom od funkcionalnih zahtjeva (FZ-4).
+
+![Kupnja karata](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/7de1506c-7e32-4d4c-be9c-4f030cb1e5a9)
