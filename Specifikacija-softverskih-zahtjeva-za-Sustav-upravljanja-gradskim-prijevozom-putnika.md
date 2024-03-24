@@ -56,7 +56,7 @@ Softversko rješenje "CityLink" predstavlja integrirani sustav upravljanja grads
 
 ### Funkcije proizvoda
 Glavne funkcije koje "CityLink sadrži:
-* Kreiranje korisničkog računa za putnika/zaposlenika - sustav će prilagoditi dostupne funkcionalnosti ovisno o tome je li račun kreirao putnik ili zaposlenik, omogućujući korisnicima pristup specifičnim opcijama prema njihovoj poziciji
+* Kreiranje korisničkog računa za putnika/zaposlenika - sustav će prilagoditi dostupne funkcionalnosti ovisno o tome je li račun kreirao putnik ili zaposlenik
 * Prikaz rasporeda vožnje - korisnici mogu pregledavati raspored vožnje za svaku autobusnu liniju, uključujući vremena polaska i dolaska na svakoj stanici
 * Statistike putovanja - korisnici mogu pregledavati statističke podatke o broju putnika koji koriste određenu liniju u određenom vremenskom razdoblju
 * Prikaz cijena te kupnja karata online - korisnici mogu vidjeti cijene karata za različite linije ili relacije kako bi se informirali o troškovima putovanja te online putem mogu kupiti te iste karte
