@@ -261,6 +261,6 @@ NFZ-6 Redovito ažuriranje sigurnosnih mjera
 ### Online kupnja karata za javni prijevoz
 ![Kupnja karata](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/7de1506c-7e32-4d4c-be9c-4f030cb1e5a9)
 ### Davanje povratnih informacija korisnika
-![Povratna informacija korisnika](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/7f2c145a-29c9-4a02-a596-dd05f898c677)
+![Povratna informacija korisnika](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/330ecf49-9ac6-4742-9872-1f7a00a4e23e)
 ### Ažuriranje informacija o vremenskim rasporedima
 ![Ažuriranje informacija o vremenskim rasporedima](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/5b5ffe5e-2539-4b86-8a84-4b6e5c95f18d)
