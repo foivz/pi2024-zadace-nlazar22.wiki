@@ -12,6 +12,7 @@ Softversko rješenje se bavi digitalizacijom poslovnih procesa tvrtke koja se ba
 * Prikazivat će raspored vožnje po linijama, vrijeme polaska i dolaska sa svake stanice
 * Statistički će izračunati broj putnika koji koriste određenu liniju bit će dostupa
 * Prikazivat će cijene karata za različite linije ili relacije koje će biti dostupne za kupnju putem online bankarstva ili slično
+* Korisniku će biti omogućeno davanje povratnih informacija, ocjenjivanje usluge te pružanje komentara i prijedloga za poboljšanje
 * Ažurirat će informacije o vremenskim rasporedima vožnji od strane administratora
 * Izrađivat će izvještaje o rasporedu vožnje za sve autobusne linije, što uključuje vrijeme polaska, dolaska i trajanje putovanja
 * Izrađivat će izvještaje o pritužbama i povratnim informacijama kako bi tvrtka pratila zadovoljstvo putnika te identificirala prostor za poboljšanje
@@ -168,6 +169,16 @@ Izvor/porijeklo| Uprava AP-a
 
 Identifikator|FZ-6
 -------------|----
+Zahtjev| Korisnicima će biti omogućeno davanje povratnih informacija, uključujući ocjenjivanje usluge, pružanje komentara te slanje prijedloga za poboljšanje
+Obrazloženje| Omogućavanje korisnicima da daju povratne informacije važno je za prikupljanje njihovog iskustva i identificiranje područja koja treba poboljšati u javnom prijevozu
+Način provjere| Korisnik će koristiti sučelje za davanje povratnih informacija, ocjenjivanje usluge, ostavljanje komentara i prijedloga. Potrebno je provjeriti je li sustav uspješno prikupio i pohranio povratne informacije korisnika
+Prioritet[1-5]| 2
+Izvor/porijeklo| Uprava AP-a
+
+***
+
+Identifikator|FZ-7
+-------------|----
 Zahtjev| Ažuriranje informacija o vremenskim rasporedima, uz mogućnost promjene dolazaka i polazaka vozila, kao i dodavanje ili brisanje ruta
 Obrazloženje| Zaposlenici trebaju imati mogućnost brze intervencije kako bi odgovorili na promjene u operativnim uvjetima, poput radova na cestama, prometnih gužvi ili izvanrednih događaja
 Način provjere| Administrator će koristiti sučelje za ažuriranje rasporeda vožnje, izvršiti promjene u dolascima i polascima vozila te dodati ili izbrisati rute te će korisnik preko svog sučelja provjeriti poklapaju li se promjene
@@ -176,7 +187,7 @@ Izvor/porijeklo| Direktor AP-a
 
 ***
 
-Identifikator|FZ-7
+Identifikator|FZ-8
 -------------|----
 Zahtjev| Izrada izvještaja o rasporedu vožnje za određeno razdoblje, uz mogućnost filtriranja po datumu i autobusnim linijama
 Obrazloženje| Izrada izvještaja o rasporedu vožnje korisna je za administrativne svrhe, kao što su praćenje operativnih performansi, analiza opterećenja na linijama i slično
@@ -186,7 +197,7 @@ Izvor/porijeklo| Uprava AP-a
 
 ***
 
-Identifikator|FZ-8
+Identifikator|FZ-9
 -------------|----
 Zahtjev| Izrada izvještaja o pritužbama i povratnim informacijama
 Obrazloženje| Izrada izvještaja o pritužbama i povratnim informacijama ključna je za praćenje zadovoljstva korisnika, identifikaciju problema i poboljšanje kvalitete usluge
@@ -196,7 +207,7 @@ Izvor/porijeklo| Uprava AP-a
 
 ***
 
-Identifikator|FZ-9
+Identifikator|FZ-10
 -------------|----
 Zahtjev| Analiza najfrekventnijih stanica
 Obrazloženje| Sustav prikazuje statističke podatke o najfrekventnijim autobusnim stanicama na temelju broja putnika koji ih koriste kako bi se povećala učinkovitost usluge
@@ -206,7 +217,7 @@ Izvor/porijeklo| Uprava AP-a
 
 ***
 
-Identifikator|FZ-10
+Identifikator|FZ-11
 -------------|----
 Zahtjev| Analiza točnosti i kašnjenja polazaka i odlazaka vozila do određenih stanica
 Obrazloženje| Omogućava identifikaciju problema s točnošću rasporeda vožnje, identifikaciju čestih uzroka kašnjenja te olakšava donošenje odluka za poboljšanja usluge
