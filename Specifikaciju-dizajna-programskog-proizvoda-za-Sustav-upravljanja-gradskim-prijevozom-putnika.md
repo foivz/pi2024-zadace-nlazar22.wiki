@@ -17,6 +17,7 @@ Stanje sustava nakon pojave iznimke|
 Standardni proces|
 Alternativni procesi|
 ### Skice ekrana uključenih u Ažuriranje informacija o vremenskim rasporedima
+![Ažuriranje informacija o vremenskim rasporedima](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/afcc6498-c16a-4481-a16b-d3b151fb6e24)
 ### Dijagram slijeda Ažuriranje informacija o vremenskim rasporedima
 ### Dijagram aktivnosti Ažuriranje informacija o vremenskim rasporedima
 ### Dijagram klasa Ažuriranje informacija o vremenskim rasporedima
