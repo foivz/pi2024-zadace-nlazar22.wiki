@@ -4,6 +4,18 @@
 
 ## Specifikacija slučaja korištenja <naziv UC1>
 ### Detaljna specifikacija
+Naziv|Opis
+-------------|----
+Naziv|
+Kratki opis|
+Sudionici|
+Okidači|
+Preduvjet|
+Stanje sustava nakon uspješnog izvršenja|
+Iznimke|
+Stanje sustava nakon pojave iznimke|
+Standardni proces|
+Alternativni procesi|
 ### Skice ekrana uključenih u
 ### Dijagram slijeda
 ### Dijagram aktivnosti
