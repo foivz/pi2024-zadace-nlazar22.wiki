@@ -2,15 +2,15 @@
 ## Opis slučajeva korištenja
 ![Screenshot_566](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/41cb9f7d-1e40-40e0-83a8-87cc03f7a1f8)
 
-## Specifikacija slučaja korištenja Ažuriranje informacija o vremenskim rasporedima
-### Detaljna specifikacija Ažuriranje informacija o vremenskim rasporedima
+## Specifikacija slučaja korištenja Ažuriranje informacija o vremenskim rasporedima autobusnih linija
+### Detaljna specifikacija Ažuriranje informacija o vremenskim rasporedima autobusnih linija
 Naziv|Opis
 -------------|----
-Naziv|
-Kratki opis|
-Sudionici|
-Okidači|
-Preduvjet|
+Naziv| Ažuriranje informacija o vremenskim rasporedima autobusnih linija
+Kratki opis| Administrator ima mogućnost promjene dolazaka i polazaka vozila, kao i dodavanje ili brisanje određenih linija.
+Sudionici| Administrator
+Okidači| Administrator pristupa funkciji ažuriranja informacija o vremenskim rasporedima.
+Preduvjet| Administrator je prijavljen u aplikaciju. <br> Definirane autobusne linije.
 Stanje sustava nakon uspješnog izvršenja|
 Iznimke|
 Stanje sustava nakon pojave iznimke|
