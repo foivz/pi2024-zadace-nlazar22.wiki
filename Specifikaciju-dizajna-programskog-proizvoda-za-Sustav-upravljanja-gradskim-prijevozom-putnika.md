@@ -2,13 +2,19 @@
 ## Opis slučajeva korištenja
 ![Screenshot_569](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/5c42e634-90fd-45e8-832d-081c7e3baef8)
 
-Kreiranje korisničkog računa - Ukoliko osoba prvi puta koristi CityLink, odabire opciju Registracije, odnosno kreiranja korisničkog računa te unosi podatke s kojima se ubuduće želi prijavljivati, a ako ima već ima postojeći korisnički račun, odabire prijavu te se prijavljuje s već postojećim korisničkim podacima.
+Postoje mnoge funkcije koje sadrži CityLink, a najbitnije su:
 
-Davanje povratnih informacija - Korisnik ima mogućnost davanja povratnih informacija o zadovoljstvu gradskog prijevoza.
+Kreiranje korisničkog računa - Ukoliko korisnik prvi puta koristi CityLink, odabire opciju Registracije, odnosno kreiranja korisničkog računa te unosi podatke s kojima se ubuduće želi prijavljivati, a ako ima već ima postojeći korisnički račun, odabire prijavu te se prijavljuje s već postojećim korisničkim podacima.
 
-Analiza najfrekventnijih stanica - na temelju podataka o broju putnika koji je posjetio određenu autobusnu stanicu u određenom vremenu, određuje se koja je najposjećenija autobusna stanica.
+Davanje povratnih informacija - Korisnik ima mogućnost davanja povratnih informacija o zadovoljstvu korištenja gradskog prijevoza.
 
-Analiza točnosti i kašnjenja polazaka i dolazaka vozila - Na temelju podataka o točnosti i kašnjenju polazaka i dolazaka vozila, moguće je lakše regulirati raspored vožnji te smanjiti potencijalna kašnjenja.
+Izrada izvještaja o povratnim informacijama - Administrator generira izvještaj o povratnim informacijama korisnika što im je ključno za praćenje zadovoljstva korisnika, identifikaciju problema i poboljšanje kvalitete usluge.
+
+Analiza najfrekventnijih stanica - Koristeći podatke o broju putnika koji je posjetio određenu autobusnu stanicu u određenom vremenu, određuje se koja je najposjećenija autobusna stanica.
+
+Analiza točnosti i kašnjenja polazaka i dolazaka vozila - Na temelju izvještaja o točnosti i kašnjenju polazaka i dolazaka vozila, moguće je lakše regulirati raspored vožnji te smanjiti potencijalna kašnjenja. 
+
+Ažuriranje informacija o vremenskim rasporedima autobusnih linija - Administrator ima mogućnost promjene dolazaka i polazaka vozila, kao i dodavanje ili brisanje određenih linija
 
 ## Specifikacija slučaja korištenja Ažuriranje informacija o vremenskim rasporedima autobusnih linija
 ### Detaljna specifikacija Ažuriranje informacija o vremenskim rasporedima autobusnih linija
