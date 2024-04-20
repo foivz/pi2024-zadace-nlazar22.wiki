@@ -3,7 +3,7 @@
 ![Screenshot_566](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/41cb9f7d-1e40-40e0-83a8-87cc03f7a1f8)
 
 ## Specifikacija slučaja korištenja Ažuriranje informacija o vremenskim rasporedima
-### Detaljna specifikacija
+### Detaljna specifikacija Ažuriranje informacija o vremenskim rasporedima
 Naziv|Opis
 -------------|----
 Naziv|
@@ -16,10 +16,10 @@ Iznimke|
 Stanje sustava nakon pojave iznimke|
 Standardni proces|
 Alternativni procesi|
-### Skice ekrana uključenih u
-### Dijagram slijeda
-### Dijagram aktivnosti
-### Dijagram klasa
+### Skice ekrana uključenih u Ažuriranje informacija o vremenskim rasporedima
+### Dijagram slijeda Ažuriranje informacija o vremenskim rasporedima
+### Dijagram aktivnosti Ažuriranje informacija o vremenskim rasporedima
+### Dijagram klasa Ažuriranje informacija o vremenskim rasporedima
 ## Specifikacija slučaja korištenja <naziv UC2>
 ### Detaljna specifikacija
 ### Skice ekrana uključenih u
