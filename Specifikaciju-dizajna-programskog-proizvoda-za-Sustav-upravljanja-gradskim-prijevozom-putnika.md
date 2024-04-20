@@ -10,7 +10,7 @@ Naziv| Ažuriranje informacija o vremenskim rasporedima autobusnih linija
 Kratki opis| Administrator ima mogućnost promjene dolazaka i polazaka vozila, kao i dodavanje ili brisanje određenih linija.
 Sudionici| Administrator
 Okidači| Administrator pristupa funkciji ažuriranja informacija o vremenskim rasporedima.
-Preduvjet| Administrator je prijavljen u aplikaciju. <br> Definirane autobusne linije.
+Preduvjet| Administrator je prijavljen u sustav. <br> Definirane autobusne linije.
 Stanje sustava nakon uspješnog izvršenja| Sve nove informacije o vremenskim rasporedima autobusnih linija bit će vidljive korisnicima CityLink-a.
 Iznimke| Unos netočnih ili nesmislenih vremenskih promjena. <br>Dodavanje nepostojećih linija.
 Stanje sustava nakon pojave iznimke| Administrator će biti obaviješten o nelogičnosti promjene ili dodavanja autobusne linije.
@@ -25,15 +25,15 @@ Alternativni procesi| (1-4) Kao i standardni proces. <br>(5) Administrator briš
 ### Detaljna specifikacija Izrada izvještaja o povratnim informacijama
 Naziv|Opis
 -------------|----
-Naziv|
-Kratki opis|
-Sudionici|
-Okidači|
-Preduvjet|
-Stanje sustava nakon uspješnog izvršenja|
-Iznimke|
-Stanje sustava nakon pojave iznimke|
-Standardni proces|
+Naziv| Izrada izvještaja o povratnim informacijama
+Kratki opis| Administrator generira izvještaj o povratnim informacijama korisnika što im je ključno za praćenje zadovoljstva korisnika, identifikaciju problema i poboljšanje kvalitete usluge.
+Sudionici| Administrator
+Okidači| Administrator pristupa funkciji izrade izvještaja o povratnim informacijama.
+Preduvjet| Administrator je prijavljen u sustav. <br> Postojeće povratne informacije korisnika.
+Stanje sustava nakon uspješnog izvršenja| Generiran je izvještaj o povratnim informacijama korisnika.
+Iznimke| Ne postoji ni jedna povratna informacija za vremensko razdoblje za koje želimo izraditi izvještaj.
+Stanje sustava nakon pojave iznimke| Izvještaj o povratnim informacijama korisnika neće se generirati.
+Standardni proces| (1) Administrator se prijavljuje u sustav. <br> (2) Administrator odabire parametre za izvještaj (vremenski raspon, vrstu povratne informacije(komentar, ocjena)). <br> (3) Administrator prikuplja sve relevantne povratne informacije od korisnika. <br> (4) Administrator analizira prikupljene podatke kako bi identificirao ključne teme, uzorke i probleme koji se pojavljuju u povratnim informacijama. <br> (5) Administrator generira izvještaj na temelju parametara, prikazujući ključne informacije o zadovoljstvu korisnika, identificiranim problemima i mogućim poboljšanjima.
 Alternativni procesi|
 ### Skice ekrana uključenih u Izrada izvještaja o povratnim informacijama
 ![Generiranje izvještaja](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/21f1fae0-e66c-4836-8858-ae84d744a6f0)
