@@ -21,11 +21,24 @@ Alternativni procesi| (1-4) Kao i standardni proces. <br>(5) Administrator briš
 ### Dijagram slijeda Ažuriranje informacija o vremenskim rasporedima
 ### Dijagram aktivnosti Ažuriranje informacija o vremenskim rasporedima
 ### Dijagram klasa Ažuriranje informacija o vremenskim rasporedima
-## Specifikacija slučaja korištenja Izrada izvještaja o pritužbama i povratnim informacijama
-### Detaljna specifikacija Izrada izvještaja o pritužbama i povratnim informacijama
-### Skice ekrana uključenih u Izrada izvještaja o pritužbama i povratnim informacijama
-### Dijagram slijeda Izrada izvještaja o pritužbama i povratnim informacijama
-### Dijagram aktivnosti Izrada izvještaja o pritužbama i povratnim informacijama
-### Dijagram klasa Izrada izvještaja o pritužbama i povratnim informacijama
+## Specifikacija slučaja korištenja Izrada izvještaja o povratnim informacijama
+### Detaljna specifikacija Izrada izvještaja o povratnim informacijama
+Naziv|Opis
+-------------|----
+Naziv|
+Kratki opis|
+Sudionici|
+Okidači|
+Preduvjet|
+Stanje sustava nakon uspješnog izvršenja|
+Iznimke|
+Stanje sustava nakon pojave iznimke|
+Standardni proces|
+Alternativni procesi|
+### Skice ekrana uključenih u Izrada izvještaja o povratnim informacijama
+![Generiranje izvještaja](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/bf9091b0-3cfd-4a30-89d6-fba0744b37ed)
+### Dijagram slijeda Izrada izvještaja o povratnim informacijama
+### Dijagram aktivnosti Izrada izvještaja o povratnim informacijama
+### Dijagram klasa Izrada izvještaja o povratnim informacijama
 ## Kompletan dijagram klasa
 ## Kompletan model podataka (ERA dijagram)
