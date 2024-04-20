@@ -34,7 +34,7 @@ Alternativni procesi| (1-4) Kao i standardni proces. <br>(5) Zaposlenik briše p
 ![Ažuriranje informacija o vremenskim rasporedima1](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/6384ed83-274c-4c1f-8319-aa6ecb0f812a)
 
 ### Dijagram slijeda Ažuriranje informacija o vremenskim rasporedima autobusnih linija
-![Sequence Diagram1](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/e1662846-49a4-46c7-b404-7b2866480f6b)
+![Sequence Diagram 1](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/c17e5eb0-a263-4ce1-a2aa-a856b0bd06c3)
 
 ### Dijagram aktivnosti Ažuriranje informacija o vremenskim rasporedima autobusnih linija
 ### Dijagram klasa Ažuriranje informacija o vremenskim rasporedima autobusnih linija
