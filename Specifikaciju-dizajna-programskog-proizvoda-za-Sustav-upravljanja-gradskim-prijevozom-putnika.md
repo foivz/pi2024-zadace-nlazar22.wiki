@@ -11,9 +11,9 @@ Kratki opis| Administrator ima mogućnost promjene dolazaka i polazaka vozila, k
 Sudionici| Administrator
 Okidači| Administrator pristupa funkciji ažuriranja informacija o vremenskim rasporedima.
 Preduvjet| Administrator je prijavljen u aplikaciju. <br> Definirane autobusne linije.
-Stanje sustava nakon uspješnog izvršenja| Sve nove informacije o vremenskim rasporedima autobusnih linija bit će vidljive korisnicima CityLink-a
-Iznimke|
-Stanje sustava nakon pojave iznimke|
+Stanje sustava nakon uspješnog izvršenja| Sve nove informacije o vremenskim rasporedima autobusnih linija bit će vidljive korisnicima CityLink-a.
+Iznimke| Unos netočnih ili nesmislenih vremenskih promjena. <br>Dodavanje nepostojećih linija.
+Stanje sustava nakon pojave iznimke| Administrator će biti obaviješten o nelogičnosti promjene ili dodavanja autobusne linije.
 Standardni proces|
 Alternativni procesi|
 ### Skice ekrana uključenih u Ažuriranje informacija o vremenskim rasporedima
