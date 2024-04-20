@@ -1,6 +1,6 @@
 # Specifikaciju dizajna programskog proizvoda za Sustav upravljanja gradskim prijevozom putnika
 ## Opis slučajeva korištenja
-![Screenshot_569](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/5c42e634-90fd-45e8-832d-081c7e3baef8)
+![UC](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/fbb5c29e-1b6f-4024-850f-4f9c3c617121)
 
 Postoje mnoge funkcije koje sadrži CityLink, a najbitnije su:
 
