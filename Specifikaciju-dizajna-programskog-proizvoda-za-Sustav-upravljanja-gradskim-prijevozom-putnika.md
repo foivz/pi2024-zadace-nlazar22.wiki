@@ -38,6 +38,9 @@ Alternativni procesi| (1-4) Kao i standardni proces. <br>(5) Zaposlenik briše p
 
 ### Dijagram aktivnosti _Ažuriranje informacija o vremenskim rasporedima autobusnih linija_
 ### Dijagram klasa _Ažuriranje informacija o vremenskim rasporedima autobusnih linija_
+
+***
+
 ## Specifikacija slučaja korištenja _Izrada izvještaja o povratnim informacijama_
 ### Detaljna specifikacija _Izrada izvještaja o povratnim informacijama_
 Naziv|Opis
