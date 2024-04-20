@@ -21,11 +21,11 @@ Alternativni procesi| (1-4) Kao i standardni proces. <br>(5) Administrator briš
 ### Dijagram slijeda Ažuriranje informacija o vremenskim rasporedima
 ### Dijagram aktivnosti Ažuriranje informacija o vremenskim rasporedima
 ### Dijagram klasa Ažuriranje informacija o vremenskim rasporedima
-## Specifikacija slučaja korištenja <naziv UC2>
-### Detaljna specifikacija
-### Skice ekrana uključenih u
-### Dijagram slijeda
-### Dijagram aktivnosti
-### Dijagram klasa
+## Specifikacija slučaja korištenja Izrada izvještaja o pritužbama i povratnim informacijama
+### Detaljna specifikacija Izrada izvještaja o pritužbama i povratnim informacijama
+### Skice ekrana uključenih u Izrada izvještaja o pritužbama i povratnim informacijama
+### Dijagram slijeda Izrada izvještaja o pritužbama i povratnim informacijama
+### Dijagram aktivnosti Izrada izvještaja o pritužbama i povratnim informacijama
+### Dijagram klasa Izrada izvještaja o pritužbama i povratnim informacijama
 ## Kompletan dijagram klasa
 ## Kompletan model podataka (ERA dijagram)
