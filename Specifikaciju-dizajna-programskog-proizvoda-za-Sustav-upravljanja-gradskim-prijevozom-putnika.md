@@ -36,7 +36,7 @@ Stanje sustava nakon pojave iznimke|
 Standardni proces|
 Alternativni procesi|
 ### Skice ekrana uključenih u Izrada izvještaja o povratnim informacijama
-![Generiranje izvještaja](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/bf9091b0-3cfd-4a30-89d6-fba0744b37ed)
+![Generiranje izvještaja](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/21f1fae0-e66c-4836-8858-ae84d744a6f0)
 ### Dijagram slijeda Izrada izvještaja o povratnim informacijama
 ### Dijagram aktivnosti Izrada izvještaja o povratnim informacijama
 ### Dijagram klasa Izrada izvještaja o povratnim informacijama
