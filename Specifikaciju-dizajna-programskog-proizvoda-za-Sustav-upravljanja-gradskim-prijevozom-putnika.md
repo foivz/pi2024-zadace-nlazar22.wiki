@@ -30,7 +30,7 @@ Iznimke| Unos netočnih ili nesmislenih vremenskih promjena. <br>Dodavanje nepos
 Stanje sustava nakon pojave iznimke| Zaposlenik će biti obaviješten o nelogičnosti promjene ili dodavanja autobusne linije.
 Standardni proces| (1) Zaposlenik se prijavljuje u sustav. <br> (2) Zaposlenik pregledava trenutne informacije autobusnih linija. <br> (3) Zaposlenik odabire linije za ažuriranje. <br> (4) Zaposlenik ažurira vremenske informacije. <br> (5) Zaposlenik dodaje nove linije. <br> (6) Zaposlenik provjerava promjene. <br> (7) Zaposlenik sprema promjene. <br> (8) Sustav obavještava korisnika o promjenama.
 Alternativni procesi| (1-4) Kao i standardni proces. <br>(5) Zaposlenik briše postojeće linije. <br> (6-7) Kao i standardni proces. <br> (8) Sustav javlja poruku zaposleniku o pogrešnom ažuriranju informacija.
-### Skice ekrana uključenih u _Ažuriranje informacija o vremenskim rasporedima_
+### Skice ekrana uključenih u _Ažuriranje informacija o vremenskim rasporedima autobusnih linija_
 ![Ažuriranje informacija o vremenskim rasporedima1](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/6384ed83-274c-4c1f-8319-aa6ecb0f812a)
 
 ### Dijagram slijeda _Ažuriranje informacija o vremenskim rasporedima autobusnih linija_
