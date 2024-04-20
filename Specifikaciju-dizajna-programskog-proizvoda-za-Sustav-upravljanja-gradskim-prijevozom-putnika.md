@@ -32,9 +32,9 @@ Standardni proces| (1) Administrator se prijavljuje u sustav. <br> (2) Administr
 Alternativni procesi| (1-4) Kao i standardni proces. <br>(5) Administrator briše postojeće linije. <br> (6-7) Kao i standardni proces. <br> (8) Sustav javlja poruku administratoru o pogrešnom ažuriranju informacija.
 ### Skice ekrana uključenih u Ažuriranje informacija o vremenskim rasporedima
 ![Ažuriranje informacija o vremenskim rasporedima](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/afcc6498-c16a-4481-a16b-d3b151fb6e24)
-### Dijagram slijeda Ažuriranje informacija o vremenskim rasporedima
-### Dijagram aktivnosti Ažuriranje informacija o vremenskim rasporedima
-### Dijagram klasa Ažuriranje informacija o vremenskim rasporedima
+### Dijagram slijeda Ažuriranje informacija o vremenskim rasporedima autobusnih linija
+### Dijagram aktivnosti Ažuriranje informacija o vremenskim rasporedima autobusnih linija
+### Dijagram klasa Ažuriranje informacija o vremenskim rasporedima autobusnih linija
 ## Specifikacija slučaja korištenja Izrada izvještaja o povratnim informacijama
 ### Detaljna specifikacija Izrada izvještaja o povratnim informacijama
 Naziv|Opis
