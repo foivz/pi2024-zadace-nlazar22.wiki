@@ -13,7 +13,7 @@ Preduvjet| Administrator je prijavljen u aplikaciju. <br> Definirane autobusne l
 Stanje sustava nakon uspješnog izvršenja| Sve nove informacije o vremenskim rasporedima autobusnih linija bit će vidljive korisnicima CityLink-a.
 Iznimke| Unos netočnih ili nesmislenih vremenskih promjena. <br>Dodavanje nepostojećih linija.
 Stanje sustava nakon pojave iznimke| Administrator će biti obaviješten o nelogičnosti promjene ili dodavanja autobusne linije.
-Standardni proces| (1) Prijava u sustav. <br> (2) Pregled trenutnih informacija. <br> (3) Odabir linije za ažuziranje. <br> (4) Ažuriranje vremenskih informacija. <br>
+Standardni proces| (1) Prijava u sustav. <br> (2) Pregled trenutnih informacija. <br> (3) Odabir linije za ažuziranje. <br> (4) Ažuriranje vremenskih informacija. <br> (5) Dodavanje novih linija. <br> (6) Brisanje postojećih linija. <br> (7) Provjeravanje promjena. <br> (8) Spremanje promjena. <br> (9) Ažuriranje javnih informacija. <br> (10) Obavještavanje korisnika.
 Alternativni procesi|
 ### Skice ekrana uključenih u Ažuriranje informacija o vremenskim rasporedima
 ![Ažuriranje informacija o vremenskim rasporedima](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/afcc6498-c16a-4481-a16b-d3b151fb6e24)
