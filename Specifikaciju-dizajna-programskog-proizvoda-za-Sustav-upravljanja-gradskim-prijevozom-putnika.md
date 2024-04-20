@@ -14,7 +14,7 @@ Stanje sustava nakon uspješnog izvršenja| Sve nove informacije o vremenskim ra
 Iznimke| Unos netočnih ili nesmislenih vremenskih promjena. <br>Dodavanje nepostojećih linija.
 Stanje sustava nakon pojave iznimke| Administrator će biti obaviješten o nelogičnosti promjene ili dodavanja autobusne linije.
 Standardni proces| (1) Administrator se prijavljuje u sustav. <br> (2) Administrator pregledava trenutne informacije autobusnih linija. <br> (3) Administrator odabire linije za ažuriranje. <br> (4) Administrator ažurira vremenske informacije. <br> (5) Administrator dodaje nove linije. <br> (6) Administrator provjerava promjene. <br> (7) Administrator sprema promjene. <br> (8) Sustav obavještava korisnika o promjenama.
-Alternativni procesi| (5) Administrator briše postojeće ili novo dodane linije. <br> (8) Sustav javlja poruku o pogrešnom ažuriranju informacija.
+Alternativni procesi| (1-4) Kao i standardni proces. <br>(5) Administrator briše postojeće ili novo dodane linije. <br> (6-7) Kao i standardni proces. <br> (8) Sustav javlja poruku o pogrešnom ažuriranju informacija.
 ### Skice ekrana uključenih u Ažuriranje informacija o vremenskim rasporedima
 ![Ažuriranje informacija o vremenskim rasporedima](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/afcc6498-c16a-4481-a16b-d3b151fb6e24)
 ### Dijagram slijeda Ažuriranje informacija o vremenskim rasporedima
