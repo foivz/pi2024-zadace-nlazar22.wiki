@@ -1,6 +1,7 @@
 # Specifikaciju dizajna programskog proizvoda za Sustav upravljanja gradskim prijevozom putnika
 ## Opis slučajeva korištenja
-![Screenshot_567](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/9d5c4b61-7ed1-49b2-85de-918337c082a2)
+![Screenshot_568](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/a2bb8d4e-30a9-482a-b93e-bc9eddfdf65e)
+
 ## Specifikacija slučaja korištenja Ažuriranje informacija o vremenskim rasporedima autobusnih linija
 ### Detaljna specifikacija Ažuriranje informacija o vremenskim rasporedima autobusnih linija
 Naziv|Opis
