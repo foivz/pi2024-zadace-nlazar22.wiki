@@ -34,6 +34,8 @@ Alternativni procesi| (1-4) Kao i standardni proces. <br>(5) Administrator briš
 ![Ažuriranje informacija o vremenskim rasporedima1](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/6384ed83-274c-4c1f-8319-aa6ecb0f812a)
 
 ### Dijagram slijeda Ažuriranje informacija o vremenskim rasporedima autobusnih linija
+![Sequence Diagram1](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/e1662846-49a4-46c7-b404-7b2866480f6b)
+
 ### Dijagram aktivnosti Ažuriranje informacija o vremenskim rasporedima autobusnih linija
 ### Dijagram klasa Ažuriranje informacija o vremenskim rasporedima autobusnih linija
 ## Specifikacija slučaja korištenja Izrada izvještaja o povratnim informacijama
