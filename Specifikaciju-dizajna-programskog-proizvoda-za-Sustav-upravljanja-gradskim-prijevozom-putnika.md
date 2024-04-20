@@ -1,5 +1,7 @@
 # Specifikaciju dizajna programskog proizvoda za Sustav upravljanja gradskim prijevozom putnika
 ## Opis slučajeva korištenja
+![Screenshot_566](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/41cb9f7d-1e40-40e0-83a8-87cc03f7a1f8)
+
 ## Specifikacija slučaja korištenja <naziv UC1>
 ### Detaljna specifikacija
 ### Skice ekrana uključenih u
