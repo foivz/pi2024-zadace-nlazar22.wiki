@@ -31,7 +31,7 @@ Stanje sustava nakon pojave iznimke| Administrator će biti obaviješten o nelog
 Standardni proces| (1) Administrator se prijavljuje u sustav. <br> (2) Administrator pregledava trenutne informacije autobusnih linija. <br> (3) Administrator odabire linije za ažuriranje. <br> (4) Administrator ažurira vremenske informacije. <br> (5) Administrator dodaje nove linije. <br> (6) Administrator provjerava promjene. <br> (7) Administrator sprema promjene. <br> (8) Sustav obavještava korisnika o promjenama.
 Alternativni procesi| (1-4) Kao i standardni proces. <br>(5) Administrator briše postojeće linije. <br> (6-7) Kao i standardni proces. <br> (8) Sustav javlja poruku administratoru o pogrešnom ažuriranju informacija.
 ### Skice ekrana uključenih u Ažuriranje informacija o vremenskim rasporedima
-![Ažuriranje informacija o vremenskim rasporedima1](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/e3a9cfa4-afac-4c74-974d-687f6e0acf18)
+![Ažuriranje informacija o vremenskim rasporedima1](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/6384ed83-274c-4c1f-8319-aa6ecb0f812a)
 
 ### Dijagram slijeda Ažuriranje informacija o vremenskim rasporedima autobusnih linija
 ### Dijagram aktivnosti Ažuriranje informacija o vremenskim rasporedima autobusnih linija
