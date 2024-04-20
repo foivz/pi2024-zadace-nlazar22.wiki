@@ -1,7 +1,6 @@
 # Specifikaciju dizajna programskog proizvoda za Sustav upravljanja gradskim prijevozom putnika
 ## Opis slučajeva korištenja
-![Screenshot_566](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/41cb9f7d-1e40-40e0-83a8-87cc03f7a1f8)
-
+![Screenshot_567](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/9d5c4b61-7ed1-49b2-85de-918337c082a2)
 ## Specifikacija slučaja korištenja Ažuriranje informacija o vremenskim rasporedima autobusnih linija
 ### Detaljna specifikacija Ažuriranje informacija o vremenskim rasporedima autobusnih linija
 Naziv|Opis
@@ -14,7 +13,7 @@ Preduvjet| Administrator je prijavljen u aplikaciju. <br> Definirane autobusne l
 Stanje sustava nakon uspješnog izvršenja| Sve nove informacije o vremenskim rasporedima autobusnih linija bit će vidljive korisnicima CityLink-a.
 Iznimke| Unos netočnih ili nesmislenih vremenskih promjena. <br>Dodavanje nepostojećih linija.
 Stanje sustava nakon pojave iznimke| Administrator će biti obaviješten o nelogičnosti promjene ili dodavanja autobusne linije.
-Standardni proces|
+Standardni proces| (1) Prijava u sustav. <br> (2) Pregled trenutnih informacija. <br> (3) Odabir linije za ažuziranje. <br> (4) Ažuriranje vremenskih informacija. <br>
 Alternativni procesi|
 ### Skice ekrana uključenih u Ažuriranje informacija o vremenskim rasporedima
 ![Ažuriranje informacija o vremenskim rasporedima](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/afcc6498-c16a-4481-a16b-d3b151fb6e24)
