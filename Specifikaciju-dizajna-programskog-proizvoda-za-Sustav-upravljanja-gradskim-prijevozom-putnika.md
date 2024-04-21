@@ -61,7 +61,7 @@ Alternativni procesi| (1-2) Kao i standardni proces. <br> (3) Sustav obavještav
 ### Skice ekrana uključenih u _Izrada izvještaja o povratnim informacijama_
 ![Generiranje izvještaja](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/21f1fae0-e66c-4836-8858-ae84d744a6f0)
 ### Dijagram slijeda _Izrada izvještaja o povratnim informacijama_
-![dijagram slijeda izvještaj o povratnim informacijama](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/607dfbd0-fc6c-459d-820d-eb5c417659ea)
+![dijagram slijeda izvjestaj o povratnim informacijama](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/a5ebc6fa-49ae-4ca8-89c9-b20196bd73b3)
 ### Dijagram aktivnosti _Izrada izvještaja o povratnim informacijama_
 ![Activity Diagram1](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/ffd310b8-081f-4864-ad7e-cd11a27c9d9d)
 ### Dijagram klasa _Izrada izvještaja o povratnim informacijama_
