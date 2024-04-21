@@ -40,7 +40,7 @@ Alternativni procesi| (1-4) Kao i standardni proces. <br>(5) Zaposlenik briše p
 ![dijagram aktivnosti azuriranje informacija o vremenskim rasporedima autobusnih linija](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/4ac5a3c9-2b8d-465f-9e42-3a2f74d273da)
 
 ### Dijagram klasa _Ažuriranje informacija o vremenskim rasporedima autobusnih linija_
-Klasa Zaposlenik sastoji se od atributa zaposlenik_id(int), ime(string) i prezime(string) te omogućuje zaposleniku pregled autobusnih linija te uređivanje autobusnih linija. Klasa AutobusnaLinija sastoji se od linija_id(int), mjesto_polaska, mjesto_dolaska, vrijeme_poslaska i vrijeme_dolaska te autobusna stanica, sve su stringovi. Omogućuje zaposleniku da postavi autobusnu liniju. Klasa BazaPodataka omogućuje administratoru upravljanje bazom podataka. Barem jedan zaposlenik može pregledavati i uređivati autobusnu liniju te minimalno jedna autobusna linija mora postojati kako bi baza podataka postojala. <br>
+Klasa Zaposlenik sastoji se od atributa zaposlenik_id(int), ime(string) i prezime(string) te omogućuje zaposleniku pregled autobusnih linija te uređivanje autobusnih linija. Klasa AutobusnaLinija sastoji se od linija_id(int), mjesto_polaska, mjesto_dolaska, vrijeme_poslaska i vrijeme_dolaska te autobusna stanica, sve su stringovi. Omogućuje zaposleniku da postavi autobusnu liniju. Klasa BazaPodataka omogućuje administratoru upravljanje bazom podataka. Barem jedan zaposlenik može pregledavati i uređivati autobusnu liniju te minimalno jedna autobusna linija mora postojati kako bi baza podataka postojala. <br><br>
 ![dijagram klasa Ažuriranje vremenskog rasporeda_1](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/d633b2c9-8734-4fd3-b74f-dcadd6189ef0)
 
 
