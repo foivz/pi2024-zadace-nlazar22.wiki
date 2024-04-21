@@ -40,7 +40,7 @@ Alternativni procesi| (1-4) Kao i standardni proces. <br>(5) Zaposlenik briše p
 ![dijagram aktivnosti azuriranje informacija o vremenskim rasporedima autobusnih linija](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/4ac5a3c9-2b8d-465f-9e42-3a2f74d273da)
 
 ### Dijagram klasa _Ažuriranje informacija o vremenskim rasporedima autobusnih linija_
-Klasa...<br>
+Klasa Zaposlenik sastoji se od atributa zaposlenik_id(int), ime(string) i prezime(string) te omogućuje zaposleniku pregled autobusnih linija te uređivanje autobusnih linija. Klasa AutobusnaLinija sastoji se od linija_id(int), mjesto_polaska, mjesto_dolaska, vrijeme_poslaska i vrijeme_dolaska te autobusna stanica, sve su stringovi. Omogućuje zaposleniku da postavi autobusnu liniju. Klasa BazaPodataka omogućuje administratoru upravljanje bazom podataka. Barem jedan zaposlenik može pregledavati i uređivati autobusnu liniju te minimalno jedna autobusna linija mora postojati kako bi baza podataka postojala. <br>
 ![dijagram klasa Ažuriranje vremenskog rasporeda_1](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/d633b2c9-8734-4fd3-b74f-dcadd6189ef0)
 
 
@@ -68,7 +68,7 @@ Alternativni procesi| (1-2) Kao i standardni proces. <br> (3) Sustav obavještav
 ### Dijagram aktivnosti _Izrada izvještaja o povratnim informacijama_
 ![Activity Diagram1](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/ffd310b8-081f-4864-ad7e-cd11a27c9d9d)
 ### Dijagram klasa _Izrada izvještaja o povratnim informacijama_
-Klasa...<br>
+Klasa Korisnik sastoji se od korisnik_id(int) te ime i prezime koji su string. Omogućuje korisniku da unosi povratne informacije. Klasa Zaposlenik se sastoji od zaposlenik_id(int), ime i prezime koji su također i ovdje string. Omogućuje zaposleniku da dohvati povratne informacije koje unese korisnik na temelju ID-a informacije. Povratna informacija sastoji se od inf_id(int), komentar(string), ocjena(float) i datum(string) te omogućuje zaposleniku da vidi sve povratne informacije. Klasa BazaPodataka omogućuje korisniku upravljanje bazom podataka. IzvjestajPovratneInformacije ima atribut datum_generiranja(string) te omogućuje zaposleniku da generira izvještaj. Jedan korisnik može unositi više povratnih informacija te zaposlenik dohvaća informacije od barem jednog korisnika ako postoje. Isto tako, mora postojati barem jedna povratna informacija ili jedan generirani izvještaj kako bi baza podataka mogla postojati-
 ![Dijagram klasa Izrada izvještaja_1](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/69da5ed0-cf35-454f-a9d5-6a02812fad26)
 
 ## Kompletan dijagram klasa
