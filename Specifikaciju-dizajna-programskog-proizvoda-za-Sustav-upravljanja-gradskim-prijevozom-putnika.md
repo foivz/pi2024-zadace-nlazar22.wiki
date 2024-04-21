@@ -34,7 +34,7 @@ Alternativni procesi| (1-4) Kao i standardni proces. <br>(5) Zaposlenik briše p
 ![Ažuriranje informacija o vremenskim rasporedima1](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/6384ed83-274c-4c1f-8319-aa6ecb0f812a)
 
 ### Dijagram slijeda _Ažuriranje informacija o vremenskim rasporedima autobusnih linija_
-![dijagram slijeda azuriranje informacija o vremenskim rasporedima autobusnih linija](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/97c148b4-e13a-4980-b89a-3094d36914f9)
+![dijagram slijeda azuriranje informacija o vremenskim rasporedima autobusnih linija](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/024b2913-5e9f-473f-bb47-956b2659a110)
 
 ### Dijagram aktivnosti _Ažuriranje informacija o vremenskim rasporedima autobusnih linija_
 ![dijagram aktivnosti azuriranje informacija o vremenskim rasporedima autobusnih linija](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/4ac5a3c9-2b8d-465f-9e42-3a2f74d273da)
@@ -61,7 +61,7 @@ Alternativni procesi| (1-2) Kao i standardni proces. <br> (3) Sustav obavještav
 ### Skice ekrana uključenih u _Izrada izvještaja o povratnim informacijama_
 ![Generiranje izvještaja](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/21f1fae0-e66c-4836-8858-ae84d744a6f0)
 ### Dijagram slijeda _Izrada izvještaja o povratnim informacijama_
-![Sequence Diagram 2](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/0dfc0571-a4e9-4a4c-9d98-f50aea5a2307)
+![dijagram slijeda izvještaj o povratnim informacijama](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/607dfbd0-fc6c-459d-820d-eb5c417659ea)
 ### Dijagram aktivnosti _Izrada izvještaja o povratnim informacijama_
 ![Activity Diagram1](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/ffd310b8-081f-4864-ad7e-cd11a27c9d9d)
 ### Dijagram klasa _Izrada izvještaja o povratnim informacijama_
