@@ -62,7 +62,7 @@ Stanje sustava nakon pojave iznimke| Izvještaj o povratnim informacijama korisn
 Standardni proces| (1) Zaposlenik se prijavljuje u sustav. <br> (2) Zaposlenik odabire parametre za izvještaj (vremenski raspon, vrstu povratne informacije(komentar, ocjena)). <br> (3) Sustav provjerava postoje li povratne informacije s određenim parametrima te ih prema njima filtrira. <br> (4) Zaposlenik prikuplja sve relevantne povratne informacije od korisnika. <br> (5) Zaposlenik analizira prikupljene podatke kako bi identificirao ključne teme, uzorke i probleme koji se pojavljuju u povratnim informacijama. <br> (6) Zaposlenik generira izvještaj na temelju parametara, prikazujući ključne informacije o zadovoljstvu korisnika te prijedlozima za poboljšanje (ako postoje).
 Alternativni procesi| (1-2) Kao i standardni proces. <br> (3) Sustav obavještava zaposlenika da ne postoje povratne informacije s određenim parametrima. <br> (4-6) Kao i standardni proces.
 ### Skice ekrana uključenih u _Izrada izvještaja o povratnim informacijama_
-![Generiranje izvještaja](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/8defc99b-66e3-4155-bf4a-1df0fcd4f440)
+![Skica Generiranje izvještaja](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/2fcc7d58-5d00-4b28-a65d-03f6ca10bcce)
 ### Dijagram slijeda _Izrada izvještaja o povratnim informacijama_
 ![dijagram slijeda izvjestaj o povratnim informacijama](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/a5ebc6fa-49ae-4ca8-89c9-b20196bd73b3)
 ### Dijagram aktivnosti _Izrada izvještaja o povratnim informacijama_
