@@ -68,6 +68,6 @@ Alternativni procesi| (1-2) Kao i standardni proces. <br> (3) Sustav obavještav
 ![Dijagram klasa Izrada izvještaja_1](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/5a70a6b4-6eed-43ce-9710-bcb7448e32e3)
 
 ## Kompletan dijagram klasa
-![dijagram klasa kompletan](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/bf5da9c8-d265-4ac6-93f0-fd4179ddfef1)
+![dijagram klasa kompletan](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/31d2196d-9711-4470-9e01-245ae4bc108e)
 
 ## Kompletan model podataka (ERA dijagram)
