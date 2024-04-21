@@ -40,6 +40,7 @@ Alternativni procesi| (1-4) Kao i standardni proces. <br>(5) Zaposlenik briše p
 ![dijagram aktivnosti azuriranje informacija o vremenskim rasporedima autobusnih linija](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/4ac5a3c9-2b8d-465f-9e42-3a2f74d273da)
 
 ### Dijagram klasa _Ažuriranje informacija o vremenskim rasporedima autobusnih linija_
+Klasa...
 ![dijagram klasa Ažuriranje vremenskog rasporeda_1](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/b4c907e7-6c46-4ade-b7d6-41997ca8adb4)
 
 
@@ -66,6 +67,7 @@ Alternativni procesi| (1-2) Kao i standardni proces. <br> (3) Sustav obavještav
 ### Dijagram aktivnosti _Izrada izvještaja o povratnim informacijama_
 ![Activity Diagram1](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/ffd310b8-081f-4864-ad7e-cd11a27c9d9d)
 ### Dijagram klasa _Izrada izvještaja o povratnim informacijama_
+Klasa...
 ![Dijagram klasa Izrada izvještaja_1](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/1c7f7eee-c3c5-4905-87ea-922274b1033a)
 
 ## Kompletan dijagram klasa
