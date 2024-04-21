@@ -40,7 +40,7 @@ Alternativni procesi| (1-4) Kao i standardni proces. <br>(5) Zaposlenik briše p
 ![dijagram aktivnosti azuriranje informacija o vremenskim rasporedima autobusnih linija](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/4ac5a3c9-2b8d-465f-9e42-3a2f74d273da)
 
 ### Dijagram klasa _Ažuriranje informacija o vremenskim rasporedima autobusnih linija_
-![dijagram klasa ažuriranje vremenskog rasporeda autobusnih linija1](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/59180459-e44c-40ff-8520-32717904cf80)
+![dijagram klasa Ažuriranje vremenskog rasporeda_1](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/1f9c7d53-1f62-4512-ab48-4c500d002a66)
 
 ***
 
@@ -65,6 +65,7 @@ Alternativni procesi| (1-2) Kao i standardni proces. <br> (3) Sustav obavještav
 ### Dijagram aktivnosti _Izrada izvještaja o povratnim informacijama_
 ![Activity Diagram1](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/ffd310b8-081f-4864-ad7e-cd11a27c9d9d)
 ### Dijagram klasa _Izrada izvještaja o povratnim informacijama_
-![dijagram klasa izrada izvještaja o povratnim informacijama](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/1bcf1c82-024e-4caf-9f96-444fe3b4996f)
+![Dijagram klasa Izrada izvještaja_1](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/5a70a6b4-6eed-43ce-9710-bcb7448e32e3)
+
 ## Kompletan dijagram klasa
 ## Kompletan model podataka (ERA dijagram)
