@@ -65,5 +65,6 @@ Alternativni procesi| (1-2) Kao i standardni proces. <br> (3) Sustav obavještav
 ### Dijagram aktivnosti _Izrada izvještaja o povratnim informacijama_
 ![Activity Diagram1](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/ffd310b8-081f-4864-ad7e-cd11a27c9d9d)
 ### Dijagram klasa _Izrada izvještaja o povratnim informacijama_
+![dijagram klasa izrada izvještaja o povratnim informacijama](https://github.com/foivz/pi2024-zadace-nlazar22/assets/162150015/1bcf1c82-024e-4caf-9f96-444fe3b4996f)
 ## Kompletan dijagram klasa
 ## Kompletan model podataka (ERA dijagram)
